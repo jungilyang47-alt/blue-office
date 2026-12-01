@@ -1,14 +1,14 @@
 {
   "date": "12.01",
-  "updated": "2026-12-01T16:40:00+09:00",
+  "updated": "2026-12-01T18:35:00+09:00",
   "live": true,
   "bubble": {
     "speaker": "블루",
-    "lines": ["오늘 <b>12건</b> 발행,", "예약 <b>1건</b> 남았어!"]
+    "lines": ["오늘 <b>16건</b> 발행,", "예약 <b>1건</b> 남았어!"]
   },
   "summary": [
     { "value": "4", "unit": "채널", "label": "가동", "tone": "green" },
-    { "value": "12", "unit": "건", "label": "오늘 발행", "tone": "ink" },
+    { "value": "16", "unit": "건", "label": "오늘 발행", "tone": "ink" },
     { "value": "1", "unit": "건", "label": "예약 대기", "tone": "gold" },
     { "value": "1", "unit": "", "label": "임시저장", "tone": "gray" }
   ],
@@ -17,7 +17,7 @@
       "id": "instagram",
       "title": "인스타그램",
       "emoji": "📷",
-      "badge": "발행 3",
+      "badge": "발행 5",
       "tone": "pink",
       "items": [
         {
@@ -40,6 +40,20 @@
           "title": "테슬라 10만대 카드뉴스",
           "time": "11:47",
           "url": "https://www.instagram.com/p/DgY8F26Eguq/"
+        },
+        {
+          "account": "1번 jiy4_7",
+          "brief": "너의 그라운드 카드뉴스",
+          "title": "MBC 너의 그라운드 한효주·공명 카드뉴스",
+          "time": "17:27",
+          "url": "https://www.instagram.com/p/DgZi8zKkwLl/"
+        },
+        {
+          "account": "2번 wjddlfdid47",
+          "brief": "테슬라 FSD V15 카드뉴스",
+          "title": "테슬라 FSD V15 미국 27대 vs 한국 0대 카드뉴스",
+          "time": "17:35",
+          "url": "https://www.instagram.com/p/DgZkAQbkvkb/"
         }
       ],
       "note": null
@@ -48,7 +62,7 @@
       "id": "threads",
       "title": "스레드",
       "emoji": "🧵",
-      "badge": "발행 5",
+      "badge": "발행 7",
       "tone": "blue",
       "items": [
         {
@@ -85,6 +99,20 @@
           "title": "퍼실 라벤더젤 쿠팡",
           "time": "13:33",
           "url": "https://www.threads.com/@wjddlfdid47/post/DgZIUIsE8An"
+        },
+        {
+          "account": "@wjddlfdid",
+          "brief": "너의 그라운드 카드뉴스",
+          "title": "MBC 너의 그라운드 한효주·공명 카드뉴스",
+          "time": "17:31",
+          "url": "https://www.threads.com/@wjddlfdid/post/DgZja4CErlG"
+        },
+        {
+          "account": "@wjddlfdid47",
+          "brief": "테슬라 FSD V15 카드뉴스",
+          "title": "테슬라 FSD V15 미국 27대 vs 한국 0대 카드뉴스",
+          "time": "17:39",
+          "url": "https://www.threads.com/@wjddlfdid47/post/DgZkb3Jk_S_"
         }
       ],
       "note": null
@@ -156,6 +184,12 @@
       "title": "네이버 블로그 (ilyang47 · ilyang4724)",
       "status": "일시정지",
       "state": "paused"
+    },
+    {
+      "time": "07:35·12:30·18:30·21:30",
+      "title": "Blue Office 현황판 자동 갱신",
+      "status": "가동중",
+      "state": "active"
     }
   ],
   "checks": [
