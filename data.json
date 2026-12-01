@@ -1,15 +1,15 @@
 {
-  "date": "12.01",
-  "updated": "2026-12-01T21:35:00+09:00",
+  "date": "12.02",
+  "updated": "2026-12-02T07:27:00+09:00",
   "live": true,
   "bubble": {
     "speaker": "블루",
-    "lines": ["오늘 <b>17건</b> 발행,", "예약 <b>1건</b> 남았어!"]
+    "lines": ["오늘 <b>4건</b> 발행,", "아침 특가 발행 완료!"]
   },
   "summary": [
     { "value": "4", "unit": "채널", "label": "가동", "tone": "green" },
-    { "value": "17", "unit": "건", "label": "오늘 발행", "tone": "ink" },
-    { "value": "1", "unit": "건", "label": "예약 대기", "tone": "gold" },
+    { "value": "4", "unit": "건", "label": "오늘 발행", "tone": "ink" },
+    { "value": "0", "unit": "건", "label": "예약 대기", "tone": "gold" },
     { "value": "1", "unit": "", "label": "임시저장", "tone": "gray" }
   ],
   "channels": [
@@ -17,43 +17,15 @@
       "id": "instagram",
       "title": "인스타그램",
       "emoji": "📷",
-      "badge": "발행 5",
+      "badge": "발행 1",
       "tone": "pink",
       "items": [
         {
           "account": "1번 jiy4_7",
-          "brief": "이노패치 특가 릴스",
-          "title": "이노패치 특가 릴스",
-          "time": "07:22",
-          "url": "https://www.instagram.com/reel/DgYdz_kB5vH/"
-        },
-        {
-          "account": "1번 jiy4_7",
-          "brief": "드라마 얼라이크 카드뉴스",
-          "title": "드라마 얼라이크 카드뉴스",
-          "time": "11:36",
-          "url": "https://www.instagram.com/p/DgY606nk5_p/"
-        },
-        {
-          "account": "2번 wjddlfdid47",
-          "brief": "테슬라 10만대 카드뉴스",
-          "title": "테슬라 10만대 카드뉴스",
-          "time": "11:47",
-          "url": "https://www.instagram.com/p/DgY8F26Eguq/"
-        },
-        {
-          "account": "1번 jiy4_7",
-          "brief": "너의 그라운드 카드뉴스",
-          "title": "MBC 너의 그라운드 한효주·공명 카드뉴스",
-          "time": "17:27",
-          "url": "https://www.instagram.com/p/DgZi8zKkwLl/"
-        },
-        {
-          "account": "2번 wjddlfdid47",
-          "brief": "테슬라 FSD V15 카드뉴스",
-          "title": "테슬라 FSD V15 미국 27대 vs 한국 0대 카드뉴스",
-          "time": "17:35",
-          "url": "https://www.instagram.com/p/DgZkAQbkvkb/"
+          "brief": "크리스마스 트리 특가 릴스",
+          "title": "12월엔 트리부터 · 아웃팅 트리 1.8m 39,600원 릴스",
+          "time": "07:25",
+          "url": "https://www.instagram.com/reel/DgbC8kIOYMR/"
         }
       ],
       "note": null
@@ -62,57 +34,15 @@
       "id": "threads",
       "title": "스레드",
       "emoji": "🧵",
-      "badge": "발행 7",
+      "badge": "발행 1",
       "tone": "blue",
       "items": [
         {
           "account": "@wjddlfdid",
-          "brief": "이노패치 특가",
-          "title": "이노패치 특가",
-          "time": "07:25",
-          "url": "https://www.threads.com/@wjddlfdid/post/DgYeu1jkmlF"
-        },
-        {
-          "account": "@wjddlfdid",
-          "brief": "얼라이크 카드뉴스",
-          "title": "얼라이크 카드뉴스",
-          "time": "11:38",
-          "url": "https://www.threads.com/@wjddlfdid/post/DgY7IcZEica"
-        },
-        {
-          "account": "@wjddlfdid",
-          "brief": "일리윤 바디로션 쿠팡",
-          "title": "일리윤 바디로션 쿠팡",
-          "time": "13:31",
-          "url": "https://www.threads.com/@wjddlfdid/post/DgZIDj1Eluj"
-        },
-        {
-          "account": "@wjddlfdid47",
-          "brief": "테슬라 10만대 카드뉴스",
-          "title": "테슬라 10만대 카드뉴스",
-          "time": "11:53",
-          "url": "https://www.threads.com/@wjddlfdid47/post/DgY84yhE-_k"
-        },
-        {
-          "account": "@wjddlfdid47",
-          "brief": "퍼실 라벤더젤 쿠팡",
-          "title": "퍼실 라벤더젤 쿠팡",
-          "time": "13:33",
-          "url": "https://www.threads.com/@wjddlfdid47/post/DgZIUIsE8An"
-        },
-        {
-          "account": "@wjddlfdid",
-          "brief": "너의 그라운드 카드뉴스",
-          "title": "MBC 너의 그라운드 한효주·공명 카드뉴스",
-          "time": "17:31",
-          "url": "https://www.threads.com/@wjddlfdid/post/DgZja4CErlG"
-        },
-        {
-          "account": "@wjddlfdid47",
-          "brief": "테슬라 FSD V15 카드뉴스",
-          "title": "테슬라 FSD V15 미국 27대 vs 한국 0대 카드뉴스",
-          "time": "17:39",
-          "url": "https://www.threads.com/@wjddlfdid47/post/DgZkb3Jk_S_"
+          "brief": "크리스마스 트리 특가",
+          "title": "아웃팅 풍성 빽빽 트리 1.8m 39,600원 특가",
+          "time": "07:22",
+          "url": "https://www.threads.com/@wjddlfdid/post/DgbCsrbkohh"
         }
       ],
       "note": null
@@ -120,33 +50,11 @@
     {
       "id": "naver",
       "title": "네이버 · 블로그스팟",
-      "emoji": "📝",
-      "badge": "발행 3",
+      "emoji": "🟢",
+      "badge": "발행 0",
       "tone": "green",
-      "items": [
-        {
-          "account": "ilyang47",
-          "brief": "100일의 거짓말 김유정 종영 화제성 1위",
-          "title": "100일의 거짓말 김유정 종영 화제성 1위 결말 갈린 이유",
-          "time": "15:09",
-          "url": "https://blog.naver.com/ilyang47/224499788679"
-        },
-        {
-          "account": "ilyang4724",
-          "brief": "테슬라 스페이스X 합병 임박",
-          "title": "테슬라 스페이스X 합병 임박 교환비율 20퍼센트가 관건",
-          "time": "15:29",
-          "url": "https://blog.naver.com/ilyang4724/224499817075"
-        },
-        {
-          "account": "블로그스팟 액티브 시니어",
-          "brief": "2027 건강보험료율 동결·도수치료",
-          "title": "2027년 건강보험료율 7.19퍼센트 동결 도수치료 연 15회 병원비 이렇게 달라집니다",
-          "time": "21:14",
-          "url": "https://ilyang47.blogspot.com/2026/12/2027-719-15.html"
-        }
-      ],
-      "note": "임시저장 1건 대기"
+      "items": [],
+      "note": "정기 발행 일시정지 · 임시저장 1건 대기"
     },
     {
       "id": "video",
@@ -157,17 +65,17 @@
       "items": [
         {
           "account": "유튜브 오늘이슈",
-          "brief": "이노패치 특가 쇼츠",
-          "title": "이노패치 특가 쇼츠",
-          "time": "07:16",
-          "url": "https://youtube.com/shorts/owj1ZE4Y7ao"
+          "brief": "크리스마스 트리 특가 쇼츠",
+          "title": "12월엔 크리스마스 트리 1.8m 반값 39,600원 쇼츠",
+          "time": "07:19",
+          "url": "https://youtube.com/shorts/Be9XtrQ3WCo"
         },
         {
           "account": "네이버 클립 wjddlfdid47",
-          "brief": "이노패치 특가 클립",
-          "title": "이노패치 특가 클립",
-          "time": "07:20",
-          "url": "https://naver.me/G4dXtmW5"
+          "brief": "크리스마스 트리 특가 클립",
+          "title": "12월엔 크리스마스 트리 1.8m 반값 39,600원 클립",
+          "time": "07:17",
+          "url": "https://naver.me/FIc7MVHF"
         }
       ],
       "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동"
