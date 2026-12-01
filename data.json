@@ -1,14 +1,14 @@
 {
   "date": "12.01",
-  "updated": "2026-12-01T18:35:00+09:00",
+  "updated": "2026-12-01T21:35:00+09:00",
   "live": true,
   "bubble": {
     "speaker": "블루",
-    "lines": ["오늘 <b>16건</b> 발행,", "예약 <b>1건</b> 남았어!"]
+    "lines": ["오늘 <b>17건</b> 발행,", "예약 <b>1건</b> 남았어!"]
   },
   "summary": [
     { "value": "4", "unit": "채널", "label": "가동", "tone": "green" },
-    { "value": "16", "unit": "건", "label": "오늘 발행", "tone": "ink" },
+    { "value": "17", "unit": "건", "label": "오늘 발행", "tone": "ink" },
     { "value": "1", "unit": "건", "label": "예약 대기", "tone": "gold" },
     { "value": "1", "unit": "", "label": "임시저장", "tone": "gray" }
   ],
@@ -119,9 +119,9 @@
     },
     {
       "id": "naver",
-      "title": "네이버 블로그",
+      "title": "네이버 · 블로그스팟",
       "emoji": "📝",
-      "badge": "발행 2",
+      "badge": "발행 3",
       "tone": "green",
       "items": [
         {
@@ -137,6 +137,13 @@
           "title": "테슬라 스페이스X 합병 임박 교환비율 20퍼센트가 관건",
           "time": "15:29",
           "url": "https://blog.naver.com/ilyang4724/224499817075"
+        },
+        {
+          "account": "블로그스팟 액티브 시니어",
+          "brief": "2027 건강보험료율 동결·도수치료",
+          "title": "2027년 건강보험료율 7.19퍼센트 동결 도수치료 연 15회 병원비 이렇게 달라집니다",
+          "time": "21:14",
+          "url": "https://ilyang47.blogspot.com/2026/12/2027-719-15.html"
         }
       ],
       "note": "임시저장 1건 대기"
