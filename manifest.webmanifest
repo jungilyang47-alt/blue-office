@@ -1,0 +1,48 @@
+{
+  "name": "Blue Office · 오늘 발행 현황판",
+  "short_name": "Blue Office",
+  "description": "오늘 몇 건 발행했는지 한눈에 보는 채널별 발행 현황판",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#FBF7EF",
+  "theme_color": "#FBF7EF",
+  "categories": ["productivity", "business"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "일정 보기",
+      "short_name": "일정",
+      "url": "./index.html#plan"
+    },
+    {
+      "name": "체크할 것",
+      "short_name": "체크",
+      "url": "./index.html#check"
+    }
+  ]
+}
