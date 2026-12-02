@@ -1,12 +1,12 @@
 {
  "date": "12.03",
- "updated": "2026-12-03T08:01:09+09:00",
+ "updated": "2026-12-03T08:33:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "오늘 <b>4건</b> 발행,",
-   "아침 쇼츠에 클립까지 올렸어요"
+   "오늘 <b>6건</b> 발행,",
+   "2번 인스타·스레드에 '대성 립밤' 카드뉴스까지 올렸어요"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "4",
+   "value": "6",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,7 +40,7 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 1",
+   "badge": "발행 2",
    "tone": "pink",
    "items": [
     {
@@ -49,6 +49,13 @@
      "title": "겨울 건조기 필수템 · 스너글 드라이시트 120매 12,700원 릴스",
      "time": "07:21",
      "url": "https://www.instagram.com/reel/Dgdm9mnhrWX/"
+    },
+    {
+     "account": "2번 wjddlfdid47",
+     "brief": "연예인 잇템 카드뉴스 ①",
+     "title": "빅뱅 대성 '대성 립밤' · 엘리자베스 아덴 에잇아워 립 프로텍턴트 스틱 12,540원",
+     "time": "08:31",
+     "url": "https://www.instagram.com/p/DgdvTC6kuG6/"
     }
    ],
    "note": null
@@ -57,7 +64,7 @@
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 1",
+   "badge": "발행 2",
    "tone": "blue",
    "items": [
     {
@@ -66,6 +73,13 @@
      "title": "스너글 드라이시트 120매 52% 12,700원 · 쿠팡 특가",
      "time": "07:23",
      "url": "https://www.threads.com/@wjddlfdid/post/DgdnhQVko1I"
+    },
+    {
+     "account": "@wjddlfdid47",
+     "brief": "연예인 잇템 카드뉴스 ①",
+     "title": "대성 립밤 엘리자베스 아덴 립 프로텍턴트 · 쿠팡 12,540원",
+     "time": "08:26",
+     "url": "https://www.threads.com/@wjddlfdid47/post/DgduENGE_96"
     }
    ],
    "note": null
@@ -101,7 +115,7 @@
      "url": "https://naver.me/5xgrp1Qd"
     }
    ],
-   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동"
+   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 2번 '대성 립밤' 카드 추가"
   }
  ],
  "schedule": [
