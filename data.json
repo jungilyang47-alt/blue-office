@@ -1,12 +1,12 @@
 {
  "date": "12.03",
- "updated": "2026-12-03T07:24:00+09:00",
+ "updated": "2026-12-03T08:01:09+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "오늘 <b>3건</b> 발행,",
-   "아침 특가 쇼츠로 시작!"
+   "오늘 <b>4건</b> 발행,",
+   "아침 쇼츠에 클립까지 올렸어요"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "3",
+   "value": "4",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -83,7 +83,7 @@
    "id": "video",
    "title": "유튜브 · 클립",
    "emoji": "🎬",
-   "badge": "발행 1",
+   "badge": "발행 2",
    "tone": "gold",
    "items": [
     {
@@ -92,6 +92,13 @@
      "title": "겨울 건조기 필수템 52% 12,700원 · 스너글 드라이시트 120매",
      "time": "07:17",
      "url": "https://youtube.com/shorts/O7jlCnG9EUk"
+    },
+    {
+     "account": "네이버 클립 wjddlfdid47",
+     "brief": "쇼핑커넥트 특가 숏폼",
+     "title": "겨울 사무실 가습기 35% 23,800원 · 듀플렉스 3.5L 무드등 가습기",
+     "time": "07:56",
+     "url": "https://naver.me/5xgrp1Qd"
     }
    ],
    "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동"
