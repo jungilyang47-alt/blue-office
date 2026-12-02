@@ -1,14 +1,14 @@
 {
   "date": "12.02",
-  "updated": "2026-12-02T12:33:00+09:00",
+  "updated": "2026-12-02T18:34:00+09:00",
   "live": true,
   "bubble": {
     "speaker": "블루",
-    "lines": ["오늘 <b>10건</b> 발행,", "애드센스 승인용 글 6편 완료!"]
+    "lines": ["오늘 <b>19건</b> 발행,", "인스타·스레드·블로그 모두 가동 중!"]
   },
   "summary": [
     { "value": "4", "unit": "채널", "label": "가동", "tone": "green" },
-    { "value": "10", "unit": "건", "label": "오늘 발행", "tone": "ink" },
+    { "value": "19", "unit": "건", "label": "오늘 발행", "tone": "ink" },
     { "value": "0", "unit": "건", "label": "예약 대기", "tone": "gold" },
     { "value": "1", "unit": "", "label": "임시저장", "tone": "gray" }
   ],
@@ -17,7 +17,7 @@
       "id": "instagram",
       "title": "인스타그램",
       "emoji": "📷",
-      "badge": "발행 1",
+      "badge": "발행 3",
       "tone": "pink",
       "items": [
         {
@@ -26,6 +26,20 @@
           "title": "12월엔 트리부터 · 아웃팅 트리 1.8m 39,600원 릴스",
           "time": "07:25",
           "url": "https://www.instagram.com/reel/DgbC8kIOYMR/"
+        },
+        {
+          "account": "1번 jiy4_7",
+          "brief": "연예 카드뉴스 · 하트비트",
+          "title": "tvN 새 드라마 하트비트 남주혁 한소희 카드뉴스",
+          "time": "17:24",
+          "url": "https://www.instagram.com/p/DgcHfVTkxs6/"
+        },
+        {
+          "account": "2번 wjddlfdid47",
+          "brief": "테슬라 카드뉴스 · 보조금",
+          "title": "테슬라 보조금 내년엔 끊길 수도 카드뉴스",
+          "time": "17:34",
+          "url": "https://www.instagram.com/p/DgcInXJkmJB/"
         }
       ],
       "note": null
@@ -34,7 +48,7 @@
       "id": "threads",
       "title": "스레드",
       "emoji": "🧵",
-      "badge": "발행 1",
+      "badge": "발행 5",
       "tone": "blue",
       "items": [
         {
@@ -43,6 +57,34 @@
           "title": "아웃팅 풍성 빽빽 트리 1.8m 39,600원 특가",
           "time": "07:22",
           "url": "https://www.threads.com/@wjddlfdid/post/DgbCsrbkohh"
+        },
+        {
+          "account": "@wjddlfdid",
+          "brief": "쿠팡 특가 · 뷰티",
+          "title": "메디필 펩타이드9 볼륨 앤 텐션 톡스 크림 프로 50g 10,700원 특가",
+          "time": "13:10",
+          "url": "https://www.threads.com/@wjddlfdid/post/Dgbqabgko2S"
+        },
+        {
+          "account": "@wjddlfdid47",
+          "brief": "쿠팡 특가 · 주방",
+          "title": "테팔 매트 프라이팬 3종 세트 47,490원 특가",
+          "time": "13:15",
+          "url": "https://www.threads.com/@wjddlfdid47/post/DgbqsIPEnzM"
+        },
+        {
+          "account": "@wjddlfdid",
+          "brief": "연예 카드뉴스 홍보",
+          "title": "tvN 새 드라마 하트비트 남주혁 한소희",
+          "time": "17:28",
+          "url": "https://www.threads.com/@wjddlfdid/post/DgcH3jRkrY1"
+        },
+        {
+          "account": "@wjddlfdid47",
+          "brief": "테슬라 카드뉴스 홍보",
+          "title": "테슬라 보조금 내년엔 끊길 수도",
+          "time": "17:41",
+          "url": "https://www.threads.com/@wjddlfdid47/post/DgcJLXIEgN0"
         }
       ],
       "note": null
@@ -51,7 +93,7 @@
       "id": "naver",
       "title": "블로그 · WP · 티스토리",
       "emoji": "🟢",
-      "badge": "발행 6",
+      "badge": "발행 9",
       "tone": "green",
       "items": [
         {
@@ -95,6 +137,27 @@
           "title": "자동차세 연납 할인과 자동차보험료 절약 특약 정리",
           "time": "12:21",
           "url": "https://dailyyangs.wordpress.com/2026/12/02/자동차세-연납-할인과-자동차보험료-절약-특약-정리/"
+        },
+        {
+          "account": "블로그스팟 액티브 시니어",
+          "brief": "애드센스 승인용 · 국민내일배움카드",
+          "title": "국민내일배움카드 2026 신청 자격 40대 50대 재취업 훈련비 300만원 본인부담",
+          "time": "14:08",
+          "url": "https://ilyang47.blogspot.com/2026/12/2026-40-50-300.html"
+        },
+        {
+          "account": "네이버 엔터 wjddlfdid47",
+          "brief": "홈판제목 · 연예 이슈",
+          "title": "김우빈 결혼 후 첫 드라마 기프트 12월 5일 첫방송",
+          "time": "17:15",
+          "url": "https://blog.naver.com/wjddlfdid47/224501475203"
+        },
+        {
+          "account": "블로그스팟 액티브 시니어",
+          "brief": "애드센스 승인용 · 연금저축 IRP",
+          "title": "연금저축 IRP 세액공제 900만원 40대 50대 연말정산 12월 31일 남은 한도 계산",
+          "time": "17:51",
+          "url": "https://ilyang47.blogspot.com/2026/12/irp-900-40-50-12-31.html"
         }
       ],
       "note": "네이버 정기 발행 일시정지 · 임시저장 1건 대기"
@@ -139,7 +202,7 @@
     },
     {
       "time": "정기 발행",
-      "title": "네이버 블로그 (ilyang47 · ilyang4724)",
+      "title": "네이버 블로그 (wjddlfdid47 · ilyang4724)",
       "status": "일시정지",
       "state": "paused"
     },
@@ -169,6 +232,11 @@
     {
       "title": "티스토리 오늘 이슈 애드센스 재검토",
       "detail": "'가치가 별로 없는 콘텐츠' 사유 · 승인용 글 더 쌓은 뒤 재검토 요청",
+      "state": "open"
+    },
+    {
+      "title": "티스토리 WORLD story(ilyang47) 다음 검색 누락 문의",
+      "detail": "cs.daum.net 접수 완료 · ilyang47@hanmail.net 답변 대기",
       "state": "open"
     }
   ]
