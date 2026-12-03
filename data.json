@@ -1,12 +1,12 @@
 {
  "date": "12.04",
- "updated": "2026-12-04T08:38:00+09:00",
+ "updated": "2026-12-04T08:53:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "오늘 <b>4건</b> 발행,",
-   "핫팩 특가에 신의 구슬 카드뉴스까지"
+   "오늘 <b>6건</b> 발행,",
+   "두피 괄사 카드뉴스까지 올렸어요"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "4",
+   "value": "6",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,7 +40,7 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 2",
+   "badge": "발행 3",
    "tone": "pink",
    "items": [
     {
@@ -56,6 +56,13 @@
      "title": "JTBC '신의 구슬' 안보현 첫 사극 · 온작 통통육포 23,900원",
      "time": "08:32",
      "url": "https://www.instagram.com/p/DggUXgWk1l8/"
+    },
+    {
+     "account": "2번 wjddlfdid47",
+     "brief": "연예인 잇템 카드뉴스",
+     "title": "이다희 두피 괄사 · 벨로즈 국산 세라믹 하트 괄사 19,500원",
+     "time": "08:48",
+     "url": "https://www.instagram.com/p/DggWEd0EtXi/"
     }
    ],
    "note": null
@@ -64,7 +71,7 @@
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 2",
+   "badge": "발행 3",
    "tone": "blue",
    "items": [
     {
@@ -79,6 +86,13 @@
      "title": "JTBC '신의 구슬' 카드뉴스 5장 · 온작 통통육포",
      "time": "08:35",
      "url": "https://www.threads.com/@wjddlfdid/post/DggUoKVEveG"
+    },
+    {
+     "account": "@wjddlfdid47",
+     "brief": "연예인 잇템 카드뉴스",
+     "title": "이다희 두피 괄사 카드뉴스 5장",
+     "time": "08:52",
+     "url": "https://www.threads.com/@wjddlfdid47/post/DggWoWLkynB"
     }
    ],
    "note": null
