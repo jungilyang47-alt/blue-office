@@ -1,1 +1,166 @@
-{"date":"12.04","updated":"2026-12-04T07:59:30+09:00","live":true,"bubble":{"speaker":"블루","lines":["오늘 <b>3건</b> 발행,","핫팩 특가 쇼츠·스레드까지 올렸어요"]},"summary":[{"value":"2","unit":"채널","label":"가동","tone":"green"},{"value":"3","unit":"건","label":"오늘 발행","tone":"ink"},{"value":"0","unit":"건","label":"예약 대기","tone":"gold"},{"value":"0","unit":"","label":"임시저장","tone":"gray"}],"channels":[{"id":"instagram","title":"인스타그램","emoji":"📷","badge":"발행 1","tone":"pink","items":[{"account":"1번 jiy4_7","brief":"핫팩 특가 릴스","title":"겨울 한파 필수템 · 쟈니베어 군인 핫팩 180g 10개 5,680원 릴스","time":"07:24","url":"https://www.instagram.com/reel/DggMAfHNq8T/"}],"note":null},{"id":"threads","title":"스레드","emoji":"🧵","badge":"발행 1","tone":"blue","items":[{"account":"@wjddlfdid","brief":"핫팩 특가 쇼츠·링크","title":"겨울 한파 필수템 · 쟈니베어 군인 핫팩 180g 10개 5,680원","time":"07:59","url":"https://www.threads.com/@wjddlfdid/post/DggQYZAEo3_"}],"note":null},{"id":"naver","title":"블로그 · WP · 티스토리","emoji":"🟢","badge":"발행 0","tone":"green","items":[],"note":"블로그스팟 1편 발행 · 네이버 정기 발행 일시정지"},{"id":"video","title":"유튜브 · 클립","emoji":"🎬","badge":"발행 1","tone":"gold","items":[{"account":"유튜브 오늘이슈","brief":"핫팩 특가 쇼츠","title":"겨울 한파 필수템 47% 5,680원 · 쟈니베어 군인 핫팩 180g 10개","time":"07:22","url":"https://youtube.com/shorts/4GUcU_NCRBY"}],"note":"티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 2번 '대성 립밤' 카드 추가"}],"schedule":[{"time":"매일 07:00","title":"인포크링크 특가 쇼츠·스레드 발행","status":"가동중","state":"active"},{"time":"08 · 13 · 18시","title":"티스토리 오늘 이슈 (엔터·경제복지·자동차)","status":"일시정지","state":"paused"},{"time":"정기 발행","title":"네이버 블로그 (wjddlfdid47 · ilyang4724)","status":"일시정지","state":"paused"},{"time":"07:35·12:30·18:30·21:30","title":"Blue Office 현황판 자동 갱신","status":"가동중","state":"active"}],"checks":[{"title":"자동차 블로그(ilyang4724) 임시저장 1건","detail":"발행 대기 중 · 확인 후 발행 여부 결정","state":"open"},{"title":"티스토리 BYD Ti 7 검토중 사진 2장 교체 여부","detail":"이미지 교체 여부 확인 필요","state":"open"},{"title":"워드프레스 데일리 양스 애드센스 연결","detail":"무료 요금제라 head 코드·ads.txt 삽입 불가 · 요금제 변경 또는 대안 필요","state":"open"},{"title":"티스토리 오늘 이슈 애드센스 재검토","detail":"'가치가 별로 없는 콘텐츠' 사유 · 승인용 글 더 쌓은 뒤 재검토 요청","state":"open"},{"title":"티스토리 WORLD story(ilyang47) 다음 검색 누락 문의","detail":"cs.daum.net 접수 완료 · ilyang47@hanmail.net 답변 대기","state":"open"}]}
+{
+ "date": "12.04",
+ "updated": "2026-12-04T08:38:00+09:00",
+ "live": true,
+ "bubble": {
+  "speaker": "블루",
+  "lines": [
+   "오늘 <b>4건</b> 발행,",
+   "핫팩 특가에 신의 구슬 카드뉴스까지"
+  ]
+ },
+ "summary": [
+  {
+   "value": "2",
+   "unit": "채널",
+   "label": "가동",
+   "tone": "green"
+  },
+  {
+   "value": "4",
+   "unit": "건",
+   "label": "오늘 발행",
+   "tone": "ink"
+  },
+  {
+   "value": "0",
+   "unit": "건",
+   "label": "예약 대기",
+   "tone": "gold"
+  },
+  {
+   "value": "0",
+   "unit": "",
+   "label": "임시저장",
+   "tone": "gray"
+  }
+ ],
+ "channels": [
+  {
+   "id": "instagram",
+   "title": "인스타그램",
+   "emoji": "📷",
+   "badge": "발행 2",
+   "tone": "pink",
+   "items": [
+    {
+     "account": "1번 jiy4_7",
+     "brief": "핫팩 특가 릴스",
+     "title": "겨울 한파 필수템 · 쟈니베어 군인 핫팩 180g 10개 5,680원 릴스",
+     "time": "07:24",
+     "url": "https://www.instagram.com/reel/DggMAfHNq8T/"
+    },
+    {
+     "account": "1번 jiy4_7",
+     "brief": "연예 제휴 카드뉴스",
+     "title": "JTBC '신의 구슬' 안보현 첫 사극 · 온작 통통육포 23,900원",
+     "time": "08:32",
+     "url": "https://www.instagram.com/p/DggUXgWk1l8/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "threads",
+   "title": "스레드",
+   "emoji": "🧵",
+   "badge": "발행 2",
+   "tone": "blue",
+   "items": [
+    {
+     "account": "@wjddlfdid",
+     "brief": "핫팩 특가 쇼츠·링크",
+     "time": "07:59",
+     "url": "https://www.threads.com/@wjddlfdid/post/DggQYZAEo3_"
+    },
+    {
+     "account": "@wjddlfdid",
+     "brief": "연예 제휴 카드뉴스",
+     "title": "JTBC '신의 구슬' 카드뉴스 5장 · 온작 통통육포",
+     "time": "08:35",
+     "url": "https://www.threads.com/@wjddlfdid/post/DggUoKVEveG"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "naver",
+   "title": "블로그 · WP · 티스토리",
+   "emoji": "🟢",
+   "badge": "발행 0",
+   "tone": "green",
+   "items": [],
+   "note": "블로그스팟 1편 발행 · 네이버 정기 발행 일시정지"
+  },
+  {
+   "id": "video",
+   "title": "유튜브 · 클립",
+   "emoji": "🎬",
+   "badge": "발행 1",
+   "tone": "gold",
+   "items": [
+    {
+     "account": "유튜브 오늘이슈",
+     "brief": "핫팩 특가 쇼츠",
+     "title": "겨울 한파 필수템 47% 5,680원 · 쟈니베어 군인 핫팩 180g 10개",
+     "time": "07:22",
+     "url": "https://youtube.com/shorts/4GUcU_NCRBY"
+    }
+   ],
+   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 2번 '대성 립밤' 카드 추가"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "매일 07:00",
+   "title": "인포크링크 특가 쇼츠·스레드 발행",
+   "status": "가동중",
+   "state": "active"
+  },
+  {
+   "time": "08 · 13 · 18시",
+   "title": "티스토리 오늘 이슈 (엔터·경제복지·자동차)",
+   "status": "일시정지",
+   "state": "paused"
+  },
+  {
+   "time": "정기 발행",
+   "title": "네이버 블로그 (wjddlfdid47 · ilyang4724)",
+   "status": "일시정지",
+   "state": "paused"
+  },
+  {
+   "time": "07:35·12:30·18:30·21:30",
+   "title": "Blue Office 현황판 자동 갱신",
+   "status": "가동중",
+   "state": "active"
+  }
+ ],
+ "checks": [
+  {
+   "title": "자동차 블로그(ilyang4724) 임시저장 1건",
+   "detail": "발행 대기 중 · 확인 후 발행 여부 결정",
+   "state": "open"
+  },
+  {
+   "title": "티스토리 BYD Ti 7 검토중 사진 2장 교체 여부",
+   "detail": "이미지 교체 여부 확인 필요",
+   "state": "open"
+  },
+  {
+   "title": "워드프레스 데일리 양스 애드센스 연결",
+   "detail": "무료 요금제라 head 코드·ads.txt 삽입 불가 · 요금제 변경 또는 대안 필요",
+   "state": "open"
+  },
+  {
+   "title": "티스토리 오늘 이슈 애드센스 재검토",
+   "detail": "'가치가 별로 없는 콘텐츠' 사유 · 승인용 글 더 쌓은 뒤 재검토 요청",
+   "state": "open"
+  },
+  {
+   "title": "티스토리 WORLD story(ilyang47) 다음 검색 누락 문의",
+   "detail": "cs.daum.net 접수 완료 · ilyang47@hanmail.net 답변 대기",
+   "state": "open"
+  }
+ ]
+}
