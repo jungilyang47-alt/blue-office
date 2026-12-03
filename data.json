@@ -1,23 +1,23 @@
 {
- "date": "12.03",
- "updated": "2026-12-03T10:32:00+09:00",
+ "date": "12.04",
+ "updated": "2026-12-04T07:26:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "오늘 <b>7건</b> 발행,",
-   "블로그스팟에 65세 임플란트·틀니 건강보험 글까지 올렸어요"
+   "오늘 <b>2건</b> 발행,",
+   "핫팩 특가 쇼츠 올렸어요"
   ]
  },
  "summary": [
   {
-   "value": "4",
+   "value": "2",
    "unit": "채널",
    "label": "가동",
    "tone": "green"
   },
   {
-   "value": "7",
+   "value": "2",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,22 +40,15 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 2",
+   "badge": "발행 1",
    "tone": "pink",
    "items": [
     {
      "account": "1번 jiy4_7",
-     "brief": "건조기 드라이시트 특가 릴스",
-     "title": "겨울 건조기 필수템 · 스너글 드라이시트 120매 12,700원 릴스",
-     "time": "07:21",
-     "url": "https://www.instagram.com/reel/Dgdm9mnhrWX/"
-    },
-    {
-     "account": "2번 wjddlfdid47",
-     "brief": "연예인 잇템 카드뉴스 ①",
-     "title": "빅뱅 대성 '대성 립밤' · 엘리자베스 아덴 에잇아워 립 프로텍턴트 스틱 12,540원",
-     "time": "09:28",
-     "url": "https://www.instagram.com/p/Dgd13BwEkIj/"
+     "brief": "핫팩 특가 릴스",
+     "title": "겨울 한파 필수템 · 쟈니베어 군인 핫팩 180g 10개 5,680원 릴스",
+     "time": "07:24",
+     "url": "https://www.instagram.com/reel/DggMAfHNq8T/"
     }
    ],
    "note": null
@@ -64,63 +57,33 @@
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 2",
+   "badge": "발행 0",
    "tone": "blue",
-   "items": [
-    {
-     "account": "@wjddlfdid",
-     "brief": "건조기 드라이시트 특가",
-     "title": "스너글 드라이시트 120매 52% 12,700원 · 쿠팡 특가",
-     "time": "07:23",
-     "url": "https://www.threads.com/@wjddlfdid/post/DgdnhQVko1I"
-    },
-    {
-     "account": "@wjddlfdid47",
-     "brief": "연예인 잇템 카드뉴스 ①",
-     "title": "대성 립밤 엘리자베스 아덴 립 프로텍턴트 · 쿠팡 12,540원",
-     "time": "08:26",
-     "url": "https://www.threads.com/@wjddlfdid47/post/DgduENGE_96"
-    }
-   ],
+   "items": [],
    "note": null
   },
   {
    "id": "naver",
    "title": "블로그 · WP · 티스토리",
    "emoji": "🟢",
-   "badge": "발행 1",
+   "badge": "발행 0",
    "tone": "green",
-   "items": [
-    {
-     "account": "블로그스팟 액티브 시니어",
-     "brief": "애드센스 승인용 장문",
-     "title": "65세 이상 임플란트 2개 틀니 건강보험 2027년 무치악 확대 본인부담",
-     "time": "10:31",
-     "url": "https://ilyang47.blogspot.com/2026/12/65-2-2027.html"
-    }
-   ],
+   "items": [],
    "note": "블로그스팟 1편 발행 · 네이버 정기 발행 일시정지"
   },
   {
    "id": "video",
    "title": "유튜브 · 클립",
    "emoji": "🎬",
-   "badge": "발행 2",
+   "badge": "발행 1",
    "tone": "gold",
    "items": [
     {
      "account": "유튜브 오늘이슈",
-     "brief": "건조기 드라이시트 특가 쇼츠",
-     "title": "겨울 건조기 필수템 52% 12,700원 · 스너글 드라이시트 120매",
-     "time": "07:17",
-     "url": "https://youtube.com/shorts/O7jlCnG9EUk"
-    },
-    {
-     "account": "네이버 클립 wjddlfdid47",
-     "brief": "쇼핑커넥트 특가 숏폼",
-     "title": "겨울 사무실 가습기 35% 23,800원 · 듀플렉스 3.5L 무드등 가습기",
-     "time": "07:56",
-     "url": "https://naver.me/5xgrp1Qd"
+     "brief": "핫팩 특가 쇼츠",
+     "title": "겨울 한파 필수템 47% 5,680원 · 쟈니베어 군인 핫팩 180g 10개",
+     "time": "07:22",
+     "url": "https://youtube.com/shorts/4GUcU_NCRBY"
     }
    ],
    "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 2번 '대성 립밤' 카드 추가"
