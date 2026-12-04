@@ -1,12 +1,12 @@
 {
  "date": "12.04",
- "updated": "2026-12-04T17:30:00+09:00",
+ "updated": "2026-12-05T00:35:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "오늘 <b>12건</b> 발행,",
-   "노인일자리 글까지 올렸어요"
+   "새벽 <b>2건</b> 더 올렸어요,",
+   "전도연 NYFCC 수상 카드뉴스예요"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "12",
+   "value": "14",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,7 +40,7 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 5",
+   "badge": "발행 6",
    "tone": "pink",
    "items": [
     {
@@ -77,6 +77,13 @@
      "title": "리센느 겨울 공항 눕시 · 노스페이스 1996 눕시 419,000원",
      "time": "14:29",
      "url": "https://www.instagram.com/p/Dgg9H2bktdb/"
+    },
+    {
+     "account": "1번 jiy4_7",
+     "brief": "연예 제휴 카드뉴스",
+     "title": "전도연 NYFCC 여우주연상 아시아 최초 · 밍크 무릎담요 17,600원",
+     "time": "00:21",
+     "url": "https://www.instagram.com/p/DgiBEQFk4O2/"
     }
    ],
    "note": null
@@ -85,7 +92,7 @@
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 5",
+   "badge": "발행 6",
    "tone": "blue",
    "items": [
     {
@@ -121,6 +128,13 @@
      "title": "리센느 공항 눕시 카드뉴스 5장",
      "time": "14:33",
      "url": "https://www.threads.com/@wjddlfdid47/post/Dgg9kBiExjl"
+    },
+    {
+     "account": "@wjddlfdid",
+     "brief": "연예 제휴 카드뉴스",
+     "title": "전도연 NYFCC 수상 카드뉴스 5장 · 밍크 무릎담요",
+     "time": "00:26",
+     "url": "https://www.threads.com/@wjddlfdid/post/DgiBa_jkkzk"
     }
    ],
    "note": null
@@ -164,7 +178,7 @@
      "url": "https://youtube.com/shorts/4GUcU_NCRBY"
     }
    ],
-   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 핫팩 아래 '리센느 공항 눕시' 카드 추가"
+   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 1번 '겨울밤 밍크 무릎담요' 카드 추가"
   }
  ],
  "schedule": [
