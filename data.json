@@ -1,12 +1,12 @@
 {
  "date": "12.05",
- "updated": "2026-12-05T07:45:00+09:00",
+ "updated": "2026-12-05T08:35:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "오늘 07시 특가 쇼츠 올렸어요,",
-   "키친아트 <b>프라이팬 61%</b> 10,000원이에요"
+   "08:15 1번 제휴 카드뉴스도 올렸어요,",
+   "'굿파트너2' <b>10.5%</b> · 태블릿 거치대 매칭"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "3",
+   "value": "5",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,9 +40,16 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 1",
+   "badge": "발행 2",
    "tone": "pink",
    "items": [
+    {
+     "account": "1번 jiy4_7",
+     "brief": "'굿파트너2' 제휴 카드뉴스",
+     "title": "굿파트너2 5회 10.5% 자체 최고 · 태블릿 거치대 19,490원",
+     "time": "08:27",
+     "url": "https://www.instagram.com/p/Dgi4UwOk1Ph/"
+    },
     {
      "account": "1번 jiy4_7",
      "brief": "프라이팬 특가 릴스",
@@ -57,9 +64,16 @@
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 1",
+   "badge": "발행 2",
    "tone": "blue",
    "items": [
+    {
+     "account": "@wjddlfdid",
+     "brief": "'굿파트너2' 제휴 카드뉴스",
+     "title": "굿파트너2 5회 10.5% 자체 최고 · 카드 5장 + 태블릿 거치대 19,490원",
+     "time": "08:28",
+     "url": "https://www.threads.com/@wjddlfdid/post/Dgi4lDZkoRt"
+    },
     {
      "account": "@wjddlfdid",
      "brief": "프라이팬 특가 링크",
@@ -94,7 +108,7 @@
      "url": "https://youtube.com/shorts/rvPyu6xh4yc"
     }
    ],
-   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 2번 '티타늄 프라이팬 61% 10,000원' 카드 추가(강조·고정)"
+   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 1번 '티타늄 프라이팬 61% 10,000원'(강조·고정) 아래 '태블릿 거치대 19,490원' 카드 추가"
   }
  ],
  "schedule": [
