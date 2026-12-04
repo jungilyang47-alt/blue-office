@@ -1,12 +1,12 @@
 {
  "date": "12.04",
- "updated": "2026-12-04T14:10:00+09:00",
+ "updated": "2026-12-04T14:40:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "오늘 <b>9건</b> 발행,",
-   "어벤져스 카드뉴스까지 올렸어요"
+   "오늘 <b>11건</b> 발행,",
+   "리센느 공항 눕시까지 올렸어요"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "9",
+   "value": "11",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,7 +40,7 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 4",
+   "badge": "발행 5",
    "tone": "pink",
    "items": [
     {
@@ -70,6 +70,13 @@
      "title": "'어벤져스: 둠스데이' 예매율 1위 · 다르다 시네마 팝콘 11,900원",
      "time": "13:56",
      "url": "https://www.instagram.com/p/Dgg5mn4k1gR/"
+    },
+    {
+     "account": "2번 wjddlfdid47",
+     "brief": "연예인 잇템 카드뉴스",
+     "title": "리센느 겨울 공항 눕시 · 노스페이스 1996 눕시 419,000원",
+     "time": "14:29",
+     "url": "https://www.instagram.com/p/Dgg9H2bktdb/"
     }
    ],
    "note": null
@@ -78,7 +85,7 @@
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 4",
+   "badge": "발행 5",
    "tone": "blue",
    "items": [
     {
@@ -107,6 +114,13 @@
      "title": "'어벤져스: 둠스데이' 카드뉴스 5장 · 시네마 팝콘",
      "time": "14:05",
      "url": "https://www.threads.com/@wjddlfdid/post/Dgg6gNoEpDX"
+    },
+    {
+     "account": "@wjddlfdid47",
+     "brief": "연예인 잇템 카드뉴스",
+     "title": "리센느 공항 눕시 카드뉴스 5장",
+     "time": "14:33",
+     "url": "https://www.threads.com/@wjddlfdid47/post/Dgg9kBiExjl"
     }
    ],
    "note": null
@@ -143,7 +157,7 @@
      "url": "https://youtube.com/shorts/4GUcU_NCRBY"
     }
    ],
-   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 1번 '시네마 팝콘' 카드 추가"
+   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 핫팩 아래 '리센느 공항 눕시' 카드 추가"
   }
  ],
  "schedule": [
