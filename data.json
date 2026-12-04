@@ -1,12 +1,12 @@
 {
- "date": "12.04",
- "updated": "2026-12-05T00:35:00+09:00",
+ "date": "12.05",
+ "updated": "2026-12-05T07:45:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "새벽 <b>2건</b> 더 올렸어요,",
-   "전도연 NYFCC 수상 카드뉴스예요"
+   "오늘 07시 특가 쇼츠 올렸어요,",
+   "키친아트 <b>프라이팬 61%</b> 10,000원이에요"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "14",
+   "value": "3",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,50 +40,15 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 6",
+   "badge": "발행 1",
    "tone": "pink",
    "items": [
     {
      "account": "1번 jiy4_7",
-     "brief": "핫팩 특가 릴스",
-     "title": "겨울 한파 필수템 · 쟈니베어 군인 핫팩 180g 10개 5,680원 릴스",
-     "time": "07:24",
-     "url": "https://www.instagram.com/reel/DggMAfHNq8T/"
-    },
-    {
-     "account": "1번 jiy4_7",
-     "brief": "연예 제휴 카드뉴스",
-     "title": "JTBC '신의 구슬' 안보현 첫 사극 · 온작 통통육포 23,900원",
-     "time": "08:32",
-     "url": "https://www.instagram.com/p/DggUXgWk1l8/"
-    },
-    {
-     "account": "2번 wjddlfdid47",
-     "brief": "연예인 잇템 카드뉴스",
-     "title": "이다희 두피 괄사 · 벨로즈 국산 세라믹 하트 괄사 19,500원",
-     "time": "08:48",
-     "url": "https://www.instagram.com/p/DggWEd0EtXi/"
-    },
-    {
-     "account": "1번 jiy4_7",
-     "brief": "연예 제휴 카드뉴스",
-     "title": "'어벤져스: 둠스데이' 예매율 1위 · 다르다 시네마 팝콘 11,900원",
-     "time": "13:56",
-     "url": "https://www.instagram.com/p/Dgg5mn4k1gR/"
-    },
-    {
-     "account": "2번 wjddlfdid47",
-     "brief": "연예인 잇템 카드뉴스",
-     "title": "리센느 겨울 공항 눕시 · 노스페이스 1996 눕시 419,000원",
-     "time": "14:29",
-     "url": "https://www.instagram.com/p/Dgg9H2bktdb/"
-    },
-    {
-     "account": "1번 jiy4_7",
-     "brief": "연예 제휴 카드뉴스",
-     "title": "전도연 NYFCC 여우주연상 아시아 최초 · 밍크 무릎담요 17,600원",
-     "time": "00:21",
-     "url": "https://www.instagram.com/p/DgiBEQFk4O2/"
+     "brief": "프라이팬 특가 릴스",
+     "title": "키친아트 티타늄 프라이팬 28cm · 61% 10,000원 릴스",
+     "time": "07:33",
+     "url": "https://www.instagram.com/reel/DgiyOeIR8w6/"
     }
    ],
    "note": null
@@ -92,49 +57,15 @@
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 6",
+   "badge": "발행 1",
    "tone": "blue",
    "items": [
     {
      "account": "@wjddlfdid",
-     "brief": "핫팩 특가 쇼츠·링크",
-     "time": "07:59",
-     "url": "https://www.threads.com/@wjddlfdid/post/DggQYZAEo3_"
-    },
-    {
-     "account": "@wjddlfdid",
-     "brief": "연예 제휴 카드뉴스",
-     "title": "JTBC '신의 구슬' 카드뉴스 5장 · 온작 통통육포",
-     "time": "08:35",
-     "url": "https://www.threads.com/@wjddlfdid/post/DggUoKVEveG"
-    },
-    {
-     "account": "@wjddlfdid47",
-     "brief": "연예인 잇템 카드뉴스",
-     "title": "이다희 두피 괄사 카드뉴스 5장",
-     "time": "08:52",
-     "url": "https://www.threads.com/@wjddlfdid47/post/DggWoWLkynB"
-    },
-    {
-     "account": "@wjddlfdid",
-     "brief": "연예 제휴 카드뉴스",
-     "title": "'어벤져스: 둠스데이' 카드뉴스 5장 · 시네마 팝콘",
-     "time": "14:05",
-     "url": "https://www.threads.com/@wjddlfdid/post/Dgg6gNoEpDX"
-    },
-    {
-     "account": "@wjddlfdid47",
-     "brief": "연예인 잇템 카드뉴스",
-     "title": "리센느 공항 눕시 카드뉴스 5장",
-     "time": "14:33",
-     "url": "https://www.threads.com/@wjddlfdid47/post/Dgg9kBiExjl"
-    },
-    {
-     "account": "@wjddlfdid",
-     "brief": "연예 제휴 카드뉴스",
-     "title": "전도연 NYFCC 수상 카드뉴스 5장 · 밍크 무릎담요",
-     "time": "00:26",
-     "url": "https://www.threads.com/@wjddlfdid/post/DgiBa_jkkzk"
+     "brief": "프라이팬 특가 링크",
+     "title": "키친아트 티타늄 프라이팬 28cm · 와우 10,000원(61%) / 일반 12,800원",
+     "time": "07:41",
+     "url": "https://www.threads.com/@wjddlfdid/post/DgiyriUk4fc"
     }
    ],
    "note": null
@@ -143,24 +74,9 @@
    "id": "naver",
    "title": "블로그 · WP · 티스토리",
    "emoji": "🟢",
-   "badge": "발행 2",
+   "badge": "발행 0",
    "tone": "green",
-   "items": [
-    {
-     "account": "블로그스팟 액티브 시니어",
-     "brief": "2027 노인일자리 자격·활동비",
-     "title": "2027년 노인일자리 130만개 신청 자격과 월 활동비 총정리",
-     "time": "17:23",
-     "url": "https://ilyang47.blogspot.com/2026/12/2027-130.html"
-    },
-    {
-     "account": "블로그스팟 액티브 시니어",
-     "brief": "장기요양 등급·2027 한도액",
-     "title": "2027년 노인장기요양보험 등급 신청 자격 방문요양 월 한도액 본인부담",
-     "time": "12:49",
-     "url": "https://ilyang47.blogspot.com/2026/12/2027.html"
-    }
-   ],
+   "items": [],
    "note": "애드센스 승인용 글 · 네이버 정기 발행 일시정지"
   },
   {
@@ -172,13 +88,13 @@
    "items": [
     {
      "account": "유튜브 오늘이슈",
-     "brief": "핫팩 특가 쇼츠",
-     "title": "겨울 한파 필수템 47% 5,680원 · 쟈니베어 군인 핫팩 180g 10개",
-     "time": "07:22",
-     "url": "https://youtube.com/shorts/4GUcU_NCRBY"
+     "brief": "프라이팬 특가 쇼츠",
+     "title": "키친아트 티타늄 프라이팬 28cm 61% 10,000원 · 리뷰 13,629개",
+     "time": "07:29",
+     "url": "https://youtube.com/shorts/rvPyu6xh4yc"
     }
    ],
-   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 1번 '겨울밤 밍크 무릎담요' 카드 추가"
+   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 2번 '티타늄 프라이팬 61% 10,000원' 카드 추가(강조·고정)"
   }
  ],
  "schedule": [
