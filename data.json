@@ -1,12 +1,12 @@
 {
  "date": "12.05",
- "updated": "2026-12-05T20:58:00+09:00",
+ "updated": "2026-12-05T21:37:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "블로그스팟에 <b>2027년 기초연금 차등지급</b> 글까지,",
-   "오늘 <b>16건</b> 발행"
+   "스레드 두 계정에 <b>생필품·먹거리 특가</b>까지,",
+   "오늘 <b>18건</b> 발행"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "16",
+   "value": "18",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -85,9 +85,23 @@
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 5",
+   "badge": "발행 7",
    "tone": "blue",
    "items": [
+    {
+     "account": "@wjddlfdid",
+     "brief": "평창수 무라벨 생수 특가",
+     "title": "평창수 무라벨 생수 2L 24개 · 와우 13,680원(35%) / 일반 16,900원",
+     "time": "21:36",
+     "url": "https://www.threads.com/@wjddlfdid/post/DgkSrKOksKm"
+    },
+    {
+     "account": "@wjddlfdid47",
+     "brief": "스너글 섬유유연제 특가",
+     "title": "스너글 초고농축 섬유유연제 4L · 와우 12,750원(48%) / 일반 16,900원",
+     "time": "21:32",
+     "url": "https://www.threads.com/@wjddlfdid47/post/DgkSFQmk90h"
+    },
     {
      "account": "@wjddlfdid47",
      "brief": "리사 물광 미스트 카드뉴스",
