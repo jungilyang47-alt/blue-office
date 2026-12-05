@@ -1,12 +1,12 @@
 {
  "date": "12.06",
- "updated": "2026-12-06T07:09:14+09:00",
+ "updated": "2026-12-06T07:28:58+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "티스토리 <b>오늘 이슈</b>에 2027년 기초생활보장 글,",
-   "오늘 <b>1건</b> 발행"
+   "세타필 로션 <b>61% 9,360원</b> 특가 쇼츠,",
+   "유튜브·인스타·스레드 <b>3곳</b> 게시 완료"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "1",
+   "value": "4",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,19 +40,33 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 0",
+   "badge": "발행 1",
    "tone": "pink",
-   "items": [],
-   "note": null
+   "items": [
+    {
+     "account": "인스타 1번 jiy4_7",
+     "brief": "세타필 모이스춰라이징 로션 591ml · 61% 9,360원 릴스",
+     "time": "07:26",
+     "url": "https://www.instagram.com/jiy4_7/reel/DglWb3phuR5/"
+    }
+   ],
+   "note": "릴스 공개 · 원본 9:16 · AI 레이블 OFF · 캡션에 프로필 링크 안내·대가성 문구·해시태그 10개"
   },
   {
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 0",
+   "badge": "발행 1",
    "tone": "blue",
-   "items": [],
-   "note": null
+   "items": [
+    {
+     "account": "@wjddlfdid",
+     "brief": "세타필 모이스춰라이징 로션 591ml 특가 소개",
+     "time": "07:24",
+     "url": "https://www.threads.com/@wjddlfdid/post/DglWI4ikgFr"
+    }
+   ],
+   "note": "상품 사진 + 단축 링크 + 대가성 문구 · 문단 간격 유지 · 비로그인 HTTP 200 확인"
   },
   {
    "id": "naver",
@@ -75,10 +89,17 @@
    "id": "video",
    "title": "유튜브 · 클립",
    "emoji": "🎬",
-   "badge": "발행 0",
+   "badge": "발행 1",
    "tone": "gold",
-   "items": [],
-   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 1번 '티타늄 프라이팬 61% 10,000원'(강조·고정) 바로 아래 'AI 1위 vs 13년 만의 2위 · 오아 아이브릭 스피커 20,800원' 카드 추가(2번째)"
+   "items": [
+    {
+     "account": "유튜브 오늘이슈",
+     "brief": "쇼츠 48.9초 · 세타필 로션 61% 9,360원",
+     "time": "07:21",
+     "url": "https://youtube.com/shorts/BFJMRX4bJog"
+    }
+   ],
+   "note": "매일 07시 인포크링크 가동 · 상단 1번(강조·고정) 세타필 로션 61% 9,360원 카드, 이어서 프라이팬·핫팩·크리스마스트리 특가 + 유튜브·티스토리 바로가기 · 오래된 특가 7건 비공개"
   }
  ],
  "schedule": [
