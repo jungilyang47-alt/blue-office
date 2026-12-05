@@ -1,12 +1,12 @@
 {
  "date": "12.06",
- "updated": "2026-12-06T07:28:58+09:00",
+ "updated": "2026-12-06T08:36:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "세타필 로션 <b>61% 9,360원</b> 특가 쇼츠,",
-   "유튜브·인스타·스레드 <b>3곳</b> 게시 완료"
+   "라이어 최종회 <b>5.2%</b> 카드뉴스,",
+   "인스타·스레드·유튜브 <b>3곳</b> · 인포크링크 등록 완료"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "4",
+   "value": "7",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,7 +40,7 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 1",
+   "badge": "발행 2",
    "tone": "pink",
    "items": [
     {
@@ -48,15 +48,21 @@
      "brief": "세타필 모이스춰라이징 로션 591ml · 61% 9,360원 릴스",
      "time": "07:26",
      "url": "https://www.instagram.com/jiy4_7/reel/DglWb3phuR5/"
+    },
+    {
+     "account": "인스타 1번 jiy4_7",
+     "brief": "MBC '라이어' 최종회 5.2% 종영 · 전기요 63% 29,900원 카드뉴스",
+     "time": "08:31",
+     "url": "https://www.instagram.com/p/DgldyJtEz2D/"
     }
    ],
-   "note": "릴스 공개 · 원본 9:16 · AI 레이블 OFF · 캡션에 프로필 링크 안내·대가성 문구·해시태그 10개"
+   "note": "릴스 공개 · 원본 9:16 · AI 레이블 OFF · 카드뉴스 5장 4:5 원본 · 캡션 문단 유지·프로필 링크 문구·대가성 문구·해시태그 10개"
   },
   {
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 1",
+   "badge": "발행 2",
    "tone": "blue",
    "items": [
     {
@@ -64,9 +70,15 @@
      "brief": "세타필 모이스춰라이징 로션 591ml 특가 소개",
      "time": "07:24",
      "url": "https://www.threads.com/@wjddlfdid/post/DglWI4ikgFr"
+    },
+    {
+     "account": "@wjddlfdid",
+     "brief": "'라이어' 최종회 카드 5장 + 본문(문단 유지)",
+     "time": "08:32",
+     "url": "https://www.threads.com/@wjddlfdid/post/Dgld8U0Ej2Y"
     }
    ],
-   "note": "상품 사진 + 단축 링크 + 대가성 문구 · 문단 간격 유지 · 비로그인 HTTP 200 확인"
+   "note": "07시 세타필 특가 글 + 카드뉴스 5장 · 링크 카드·대가성 문구 · 비로그인 HTTP 200 확인"
   },
   {
    "id": "naver",
@@ -89,7 +101,7 @@
    "id": "video",
    "title": "유튜브 · 클립",
    "emoji": "🎬",
-   "badge": "발행 1",
+   "badge": "발행 2",
    "tone": "gold",
    "items": [
     {
@@ -97,9 +109,15 @@
      "brief": "쇼츠 48.9초 · 세타필 로션 61% 9,360원",
      "time": "07:21",
      "url": "https://youtube.com/shorts/BFJMRX4bJog"
+    },
+    {
+     "account": "유튜브 오늘이슈",
+     "brief": "커뮤니티 게시물 · '라이어' 최종회 카드 5장",
+     "time": "08:34",
+     "url": "https://www.youtube.com/post/UgkxecgzfThw59zFlLiPkrKUPBgemgVkOUcc"
     }
    ],
-   "note": "매일 07시 인포크링크 가동 · 상단 1번(강조·고정) 세타필 로션 61% 9,360원 카드, 이어서 프라이팬·핫팩·크리스마스트리 특가 + 유튜브·티스토리 바로가기 · 오래된 특가 7건 비공개"
+   "note": "매일 07시 인포크링크 가동 · 상단 1번(강조·고정) 세타필 로션 61% 9,360원 카드, 이어서 티타늄 프라이팬·라이어 전기요 카드 + 유튜브·티스토리 바로가기"
   }
  ],
  "schedule": [
