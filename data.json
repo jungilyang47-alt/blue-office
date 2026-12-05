@@ -1,12 +1,12 @@
 {
  "date": "12.05",
- "updated": "2026-12-05T09:27:00+09:00",
+ "updated": "2026-12-05T17:15:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "유튜브 커뮤니티 게시물도 2건 올렸어요,",
-   "카드뉴스 <b>5장씩</b> · 오늘 <b>9건</b> 발행"
+   "인스타·스레드·유튜브에 <b>AI 음원 카드뉴스</b>까지,",
+   "오늘 <b>12건</b> 발행"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "9",
+   "value": "12",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,9 +40,16 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 3",
+   "badge": "발행 4",
    "tone": "pink",
    "items": [
+    {
+     "account": "1번 jiy4_7",
+     "brief": "AI 음원 1위 · 베스티 역주행 카드뉴스",
+     "title": "AI가 만든 노래가 인기가요 1위 · 13년 만에 돌아온 2위 베스티 · 오아 아이브릭 20,800원",
+     "time": "17:03",
+     "url": "https://www.instagram.com/p/DgjzhtrE4fd/"
+    },
     {
      "account": "1번 jiy4_7",
      "brief": "'굿파트너2' 제휴 카드뉴스",
@@ -71,9 +78,16 @@
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 3",
+   "badge": "발행 4",
    "tone": "blue",
    "items": [
+    {
+     "account": "@wjddlfdid",
+     "brief": "AI 음원 1위 · 베스티 역주행 카드뉴스",
+     "title": "카드 5장 + 오아 아이브릭 스피커 20,800원 · 쿠팡 단축 링크",
+     "time": "17:09",
+     "url": "https://www.threads.com/@wjddlfdid/post/Dgj0M5rkvhA"
+    },
     {
      "account": "@wjddlfdid",
      "brief": "'굿파트너2' 제휴 카드뉴스",
@@ -111,9 +125,16 @@
    "id": "video",
    "title": "유튜브 · 클립",
    "emoji": "🎬",
-   "badge": "발행 3",
+   "badge": "발행 4",
    "tone": "gold",
    "items": [
+    {
+     "account": "유튜브 오늘이슈 게시물",
+     "brief": "AI 음원 1위 · 베스티 역주행 카드뉴스 게시물",
+     "title": "AI가 만든 노래가 1위 · 베스티 '연애의 조건' 13년 만의 2위 · 오아 아이브릭 20,800원 · 카드 5장",
+     "time": "17:12",
+     "url": "https://www.youtube.com/post/UgkxhbqkDR_-FLZkUcxKsIvgCbM3pppP427X"
+    },
     {
      "account": "유튜브 오늘이슈",
      "brief": "프라이팬 특가 쇼츠",
@@ -136,7 +157,7 @@
      "url": "https://www.youtube.com/post/UgkxwbE-pcTXL8Zg3ay3sjQj4QrLP15wqi6c"
     }
    ],
-   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 1번 '티타늄 프라이팬 61% 10,000원'(강조·고정) 아래 '릴리바이레드 러브빔 치크밤 30% 9,120원' 카드 추가(2번째)"
+   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 1번 '티타늄 프라이팬 61% 10,000원'(강조·고정) 바로 아래 'AI 1위 vs 13년 만의 2위 · 오아 아이브릭 스피커 20,800원' 카드 추가(2번째)"
   }
  ],
  "schedule": [
