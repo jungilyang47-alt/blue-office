@@ -1,12 +1,12 @@
 {
  "date": "12.05",
- "updated": "2026-12-05T17:15:00+09:00",
+ "updated": "2026-12-05T17:35:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "인스타·스레드·유튜브에 <b>AI 음원 카드뉴스</b>까지,",
-   "오늘 <b>12건</b> 발행"
+   "인스타·스레드·유튜브에 <b>리사 미스트 카드뉴스</b>까지,",
+   "오늘 <b>15건</b> 발행"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "12",
+   "value": "15",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,9 +40,16 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 4",
+   "badge": "발행 5",
    "tone": "pink",
    "items": [
+    {
+     "account": "2번 wjddlfdid47",
+     "brief": "리사 물광 미스트 카드뉴스",
+     "title": "블랙핑크 리사 물광 비결 · 달바 화이트 트러플 퍼스트 스프레이 세럼 17,800원",
+     "time": "17:21",
+     "url": "https://www.instagram.com/p/Dgj1mn5EkhX/"
+    },
     {
      "account": "1번 jiy4_7",
      "brief": "AI 음원 1위 · 베스티 역주행 카드뉴스",
@@ -78,9 +85,16 @@
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 4",
+   "badge": "발행 5",
    "tone": "blue",
    "items": [
+    {
+     "account": "@wjddlfdid47",
+     "brief": "리사 물광 미스트 카드뉴스",
+     "title": "카드 5장 + 달바 화이트 트러플 퍼스트 스프레이 세럼 17,800원 · 쿠팡 단축 링크",
+     "time": "17:27",
+     "url": "https://www.threads.com/@wjddlfdid47/post/Dgj19gsE3z7"
+    },
     {
      "account": "@wjddlfdid",
      "brief": "AI 음원 1위 · 베스티 역주행 카드뉴스",
@@ -125,9 +139,16 @@
    "id": "video",
    "title": "유튜브 · 클립",
    "emoji": "🎬",
-   "badge": "발행 4",
+   "badge": "발행 5",
    "tone": "gold",
    "items": [
+    {
+     "account": "유튜브 오늘이슈 게시물",
+     "brief": "리사 물광 미스트 카드뉴스 게시물",
+     "title": "블랙핑크 리사 물광 비결 · 달바 화이트 트러플 퍼스트 스프레이 세럼 17,800원 · 카드 5장",
+     "time": "17:28",
+     "url": "https://www.youtube.com/post/Ugkxd-Yv53LNVSXalM7AMXVg7fTwVRX9UL56"
+    },
     {
      "account": "유튜브 오늘이슈 게시물",
      "brief": "AI 음원 1위 · 베스티 역주행 카드뉴스 게시물",
