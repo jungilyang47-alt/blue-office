@@ -1,12 +1,12 @@
 {
- "date": "12.05",
- "updated": "2026-12-05T21:37:00+09:00",
+ "date": "12.06",
+ "updated": "2026-12-06T07:09:14+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "스레드 두 계정에 <b>생필품·먹거리 특가</b>까지,",
-   "오늘 <b>18건</b> 발행"
+   "티스토리 <b>오늘 이슈</b>에 2027년 기초생활보장 글,",
+   "오늘 <b>1건</b> 발행"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "18",
+   "value": "1",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,104 +40,18 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 5",
+   "badge": "발행 0",
    "tone": "pink",
-   "items": [
-    {
-     "account": "2번 wjddlfdid47",
-     "brief": "리사 물광 미스트 카드뉴스",
-     "title": "블랙핑크 리사 물광 비결 · 달바 화이트 트러플 퍼스트 스프레이 세럼 17,800원",
-     "time": "17:21",
-     "url": "https://www.instagram.com/p/Dgj1mn5EkhX/"
-    },
-    {
-     "account": "1번 jiy4_7",
-     "brief": "AI 음원 1위 · 베스티 역주행 카드뉴스",
-     "title": "AI가 만든 노래가 인기가요 1위 · 13년 만에 돌아온 2위 베스티 · 오아 아이브릭 20,800원",
-     "time": "17:03",
-     "url": "https://www.instagram.com/p/DgjzhtrE4fd/"
-    },
-    {
-     "account": "1번 jiy4_7",
-     "brief": "'굿파트너2' 제휴 카드뉴스",
-     "title": "굿파트너2 5회 10.5% 자체 최고 · 태블릿 거치대 19,490원",
-     "time": "08:27",
-     "url": "https://www.instagram.com/p/Dgi4UwOk1Ph/"
-    },
-    {
-     "account": "1번 jiy4_7",
-     "brief": "프라이팬 특가 릴스",
-     "title": "키친아트 티타늄 프라이팬 28cm · 61% 10,000원 릴스",
-     "time": "07:33",
-     "url": "https://www.instagram.com/reel/DgiyOeIR8w6/"
-    },
-    {
-     "account": "2번 wjddlfdid47",
-     "brief": "홍은채 러브빔 치크밤 카드뉴스",
-     "title": "르세라핌 홍은채 × 릴리바이레드 러브빔 치크밤 · 쿠팡 9,120원",
-     "time": "08:39",
-     "url": "https://www.instagram.com/p/Dgi5xXKEgLL/"
-    }
-   ],
+   "items": [],
    "note": null
   },
   {
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 7",
+   "badge": "발행 0",
    "tone": "blue",
-   "items": [
-    {
-     "account": "@wjddlfdid",
-     "brief": "평창수 무라벨 생수 특가",
-     "title": "평창수 무라벨 생수 2L 24개 · 와우 13,680원(35%) / 일반 16,900원",
-     "time": "21:36",
-     "url": "https://www.threads.com/@wjddlfdid/post/DgkSrKOksKm"
-    },
-    {
-     "account": "@wjddlfdid47",
-     "brief": "스너글 섬유유연제 특가",
-     "title": "스너글 초고농축 섬유유연제 4L · 와우 12,750원(48%) / 일반 16,900원",
-     "time": "21:32",
-     "url": "https://www.threads.com/@wjddlfdid47/post/DgkSFQmk90h"
-    },
-    {
-     "account": "@wjddlfdid47",
-     "brief": "리사 물광 미스트 카드뉴스",
-     "title": "카드 5장 + 달바 화이트 트러플 퍼스트 스프레이 세럼 17,800원 · 쿠팡 단축 링크",
-     "time": "17:27",
-     "url": "https://www.threads.com/@wjddlfdid47/post/Dgj19gsE3z7"
-    },
-    {
-     "account": "@wjddlfdid",
-     "brief": "AI 음원 1위 · 베스티 역주행 카드뉴스",
-     "title": "카드 5장 + 오아 아이브릭 스피커 20,800원 · 쿠팡 단축 링크",
-     "time": "17:09",
-     "url": "https://www.threads.com/@wjddlfdid/post/Dgj0M5rkvhA"
-    },
-    {
-     "account": "@wjddlfdid",
-     "brief": "'굿파트너2' 제휴 카드뉴스",
-     "title": "굿파트너2 5회 10.5% 자체 최고 · 카드 5장 + 태블릿 거치대 19,490원",
-     "time": "08:28",
-     "url": "https://www.threads.com/@wjddlfdid/post/Dgi4lDZkoRt"
-    },
-    {
-     "account": "@wjddlfdid",
-     "brief": "프라이팬 특가 링크",
-     "title": "키친아트 티타늄 프라이팬 28cm · 와우 10,000원(61%) / 일반 12,800원",
-     "time": "07:41",
-     "url": "https://www.threads.com/@wjddlfdid/post/DgiyriUk4fc"
-    },
-    {
-     "account": "@wjddlfdid47",
-     "brief": "홍은채 러브빔 치크밤 카드뉴스",
-     "title": "카드 5장 + 러브빔 치크밤 9,120원 · 쿠팡 단축 링크",
-     "time": "09:08",
-     "url": "https://www.threads.com/@wjddlfdid47/post/Dgi9LkUk8cr"
-    }
-   ],
+   "items": [],
    "note": null
   },
   {
@@ -148,11 +62,11 @@
    "tone": "green",
    "items": [
     {
-     "account": "블로그스팟 액티브 시니어",
-     "brief": "2027년 기초연금 차등지급 글",
-     "title": "2027년 기초연금 인상 38만원 소득 하위 30% 차등지급 부부 감액 신청 자격",
-     "time": "20:58",
-     "url": "https://ilyang47.blogspot.com/2026/12/2027-38-30.html"
+     "account": "티스토리 오늘 이슈",
+     "brief": "2027년 기초생활보장 생계급여 글",
+     "title": "2027년 기초생활보장 생계급여 875533원 소득인정액 계산과 신청 방법",
+     "time": "07:08",
+     "url": "https://ilyang4724.tistory.com/entry/2027%EB%85%84-%EA%B8%B0%EC%B4%88%EC%83%9D%ED%99%9C%EB%B3%B4%EC%9E%A5-%EC%83%9D%EA%B3%84%EA%B8%89%EC%97%AC-875533%EC%9B%90-%EC%86%8C%EB%93%9D%EC%9D%B8%EC%A0%95%EC%95%A1-%EA%B3%84%EC%82%B0%EA%B3%BC-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95"
     }
    ],
    "note": "애드센스 승인용 글 · 네이버 정기 발행 일시정지"
@@ -161,45 +75,9 @@
    "id": "video",
    "title": "유튜브 · 클립",
    "emoji": "🎬",
-   "badge": "발행 5",
+   "badge": "발행 0",
    "tone": "gold",
-   "items": [
-    {
-     "account": "유튜브 오늘이슈 게시물",
-     "brief": "리사 물광 미스트 카드뉴스 게시물",
-     "title": "블랙핑크 리사 물광 비결 · 달바 화이트 트러플 퍼스트 스프레이 세럼 17,800원 · 카드 5장",
-     "time": "17:28",
-     "url": "https://www.youtube.com/post/Ugkxd-Yv53LNVSXalM7AMXVg7fTwVRX9UL56"
-    },
-    {
-     "account": "유튜브 오늘이슈 게시물",
-     "brief": "AI 음원 1위 · 베스티 역주행 카드뉴스 게시물",
-     "title": "AI가 만든 노래가 1위 · 베스티 '연애의 조건' 13년 만의 2위 · 오아 아이브릭 20,800원 · 카드 5장",
-     "time": "17:12",
-     "url": "https://www.youtube.com/post/UgkxhbqkDR_-FLZkUcxKsIvgCbM3pppP427X"
-    },
-    {
-     "account": "유튜브 오늘이슈",
-     "brief": "프라이팬 특가 쇼츠",
-     "title": "키친아트 티타늄 프라이팬 28cm 61% 10,000원 · 리뷰 13,629개",
-     "time": "07:29",
-     "url": "https://youtube.com/shorts/rvPyu6xh4yc"
-    },
-    {
-     "account": "유튜브 오늘이슈 게시물",
-     "brief": "'굿파트너2' 제휴 카드뉴스 게시물",
-     "title": "굿파트너2 5회 10.5% 자체 최고 · 태블릿 거치대 19,490원 · 카드 5장",
-     "time": "09:16",
-     "url": "https://www.youtube.com/post/UgkxBPpqCjo_6P7mYqaY71wX1dVrOaJRw1ng"
-    },
-    {
-     "account": "유튜브 오늘이슈 게시물",
-     "brief": "홍은채 러브빔 치크밤 카드뉴스 게시물",
-     "title": "르세라핌 홍은채 × 릴리바이레드 러브빔 치크밤 · 쿠팡 9,120원 · 카드 5장",
-     "time": "09:21",
-     "url": "https://www.youtube.com/post/UgkxwbE-pcTXL8Zg3ay3sjQj4QrLP15wqi6c"
-    }
-   ],
+   "items": [],
    "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 1번 '티타늄 프라이팬 61% 10,000원'(강조·고정) 바로 아래 'AI 1위 vs 13년 만의 2위 · 오아 아이브릭 스피커 20,800원' 카드 추가(2번째)"
   }
  ],
