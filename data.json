@@ -1,12 +1,12 @@
 {
  "date": "12.05",
- "updated": "2026-12-05T08:35:00+09:00",
+ "updated": "2026-12-05T09:12:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
    "08:15 1번 제휴 카드뉴스도 올렸어요,",
-   "'굿파트너2' <b>10.5%</b> · 태블릿 거치대 매칭"
+   "2번 <b>홍은채 러브빔 치크밤</b> 카드뉴스·스레드까지 <b>7건</b>"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "5",
+   "value": "7",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,7 +40,7 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 2",
+   "badge": "발행 3",
    "tone": "pink",
    "items": [
     {
@@ -56,6 +56,13 @@
      "title": "키친아트 티타늄 프라이팬 28cm · 61% 10,000원 릴스",
      "time": "07:33",
      "url": "https://www.instagram.com/reel/DgiyOeIR8w6/"
+    },
+    {
+     "account": "2번 wjddlfdid47",
+     "brief": "홍은채 러브빔 치크밤 카드뉴스",
+     "title": "르세라핌 홍은채 × 릴리바이레드 러브빔 치크밤 · 쿠팡 9,120원",
+     "time": "08:39",
+     "url": "https://www.instagram.com/p/Dgi5xXKEgLL/"
     }
    ],
    "note": null
@@ -64,7 +71,7 @@
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 2",
+   "badge": "발행 3",
    "tone": "blue",
    "items": [
     {
@@ -80,6 +87,13 @@
      "title": "키친아트 티타늄 프라이팬 28cm · 와우 10,000원(61%) / 일반 12,800원",
      "time": "07:41",
      "url": "https://www.threads.com/@wjddlfdid/post/DgiyriUk4fc"
+    },
+    {
+     "account": "@wjddlfdid47",
+     "brief": "홍은채 러브빔 치크밤 카드뉴스",
+     "title": "카드 5장 + 러브빔 치크밤 9,120원 · 쿠팡 단축 링크",
+     "time": "09:08",
+     "url": "https://www.threads.com/@wjddlfdid47/post/Dgi9LkUk8cr"
     }
    ],
    "note": null
@@ -108,7 +122,7 @@
      "url": "https://youtube.com/shorts/rvPyu6xh4yc"
     }
    ],
-   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 1번 '티타늄 프라이팬 61% 10,000원'(강조·고정) 아래 '태블릿 거치대 19,490원' 카드 추가"
+   "note": "티스토리 일시정지 · 매일 07시 인포크링크 가동 · 상단 1번 '티타늄 프라이팬 61% 10,000원'(강조·고정) 아래 '릴리바이레드 러브빔 치크밤 30% 9,120원' 카드 추가(2번째)"
   }
  ],
  "schedule": [
