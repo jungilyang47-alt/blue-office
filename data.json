@@ -1,6 +1,6 @@
 {
  "date": "12.06",
- "updated": "2026-12-06T08:55:19+09:00",
+ "updated": "2026-12-06T11:50:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "10",
+   "value": "11",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -96,7 +96,7 @@
    "id": "naver",
    "title": "블로그 · WP · 티스토리",
    "emoji": "🟢",
-   "badge": "발행 1",
+   "badge": "발행 2",
    "tone": "green",
    "items": [
     {
@@ -105,9 +105,16 @@
      "title": "2027년 기초생활보장 생계급여 875533원 소득인정액 계산과 신청 방법",
      "time": "07:08",
      "url": "https://ilyang4724.tistory.com/entry/2027%EB%85%84-%EA%B8%B0%EC%B4%88%EC%83%9D%ED%99%9C%EB%B3%B4%EC%9E%A5-%EC%83%9D%EA%B3%84%EA%B8%89%EC%97%AC-875533%EC%9B%90-%EC%86%8C%EB%93%9D%EC%9D%B8%EC%A0%95%EC%95%A1-%EA%B3%84%EC%82%B0%EA%B3%BC-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95"
+    },
+    {
+     "account": "티스토리 오늘 이슈",
+     "brief": "2027년 건강보험료율 동결·장기요양보험료 인상 글",
+     "title": "2027년 건강보험료율 7.19% 동결 장기요양보험료 0.9994% 인상 계산 방법",
+     "time": "11:48",
+     "url": "https://ilyang4724.tistory.com/entry/2027%EB%85%84-%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C%EC%9C%A8-719-%EB%8F%99%EA%B2%B0-%EC%9E%A5%EA%B8%B0%EC%9A%94%EC%96%91%EB%B3%B4%ED%97%98%EB%A3%8C-09994-%EC%9D%B8%EC%83%81-%EA%B3%84%EC%82%B0-%EB%B0%A9%EB%B2%95"
     }
    ],
-   "note": "애드센스 승인용 글 · 네이버 정기 발행 일시정지"
+   "note": "애드센스 승인용 글 2편 · 네이버 정기 발행 일시정지"
   },
   {
    "id": "video",
