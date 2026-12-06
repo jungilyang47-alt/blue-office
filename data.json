@@ -1,23 +1,23 @@
 {
- "date": "12.06",
- "updated": "2026-12-06T19:58:00+09:00",
+ "date": "12.07",
+ "updated": "2026-12-07T07:26:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "티스토리 <b>오토 인사이드</b> 자동차 법규·신차 정보 승인글 2편 발행,",
-   "사진 6장씩·표 2~3개·FAQ 5문항 · 오늘 <b>18건</b>"
+   "인포크링크 07시 특가 <b>듀라셀 AA 건전지 20개입</b> 22% 14,900원 쇼츠,",
+   "유튜브·인스타 1번·스레드 3곳 공개 게시 · 오늘 <b>3건</b>"
   ]
  },
  "summary": [
   {
-   "value": "2",
+   "value": "3",
    "unit": "채널",
    "label": "가동",
    "tone": "green"
   },
   {
-   "value": "18",
+   "value": "3",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,156 +40,58 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 3",
+   "badge": "발행 1",
    "tone": "pink",
    "items": [
     {
      "account": "인스타 1번 jiy4_7",
-     "brief": "세타필 모이스춰라이징 로션 591ml · 61% 9,360원 릴스",
-     "time": "07:26",
-     "url": "https://www.instagram.com/jiy4_7/reel/DglWb3phuR5/"
-    },
-    {
-     "account": "인스타 1번 jiy4_7",
-     "brief": "MBC '라이어' 최종회 5.2% 종영 · 전기요 63% 29,900원 카드뉴스",
-     "time": "08:31",
-     "url": "https://www.instagram.com/p/DgldyJtEz2D/"
-    },
-    {
-     "account": "인스타 2번 wjddlfdid47",
-     "brief": "김유정 AAA 출국룩 레더 재킷 카드뉴스 5장 · 같은 타입 쿠팡 상품 링크",
-     "time": "08:44",
-     "url": "https://www.instagram.com/p/DglfR3WEgER/"
+     "brief": "듀라셀 AA 건전지 20개입 · 22% 14,900원 릴스",
+     "time": "07:19",
+     "url": "https://www.instagram.com/jiy4_7/reel/Dgn6VSsBM-F/"
     }
    ],
-   "note": "릴스 공개 · 원본 9:16 · AI 레이블 OFF · 카드뉴스 5장 4:5 원본 · 캡션 문단 유지·프로필 링크 문구·대가성 문구·해시태그 10개"
+   "note": "07시 인포크링크 특가 쇼츠 릴스 · 9:16 원본 · AI 레이블 OFF · 캡션에 프로필 링크 안내·대가성 문구·해시태그 10개"
   },
   {
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 5",
+   "badge": "발행 1",
    "tone": "blue",
    "items": [
     {
      "account": "@wjddlfdid",
-     "brief": "세타필 모이스춰라이징 로션 591ml 특가 소개",
-     "time": "07:24",
-     "url": "https://www.threads.com/@wjddlfdid/post/DglWI4ikgFr"
-    },
-    {
-     "account": "@wjddlfdid",
-     "brief": "'라이어' 최종회 카드 5장 + 본문(문단 유지)",
-     "time": "08:32",
-     "url": "https://www.threads.com/@wjddlfdid/post/Dgld8U0Ej2Y"
-    },
-    {
-     "account": "@wjddlfdid47",
-     "brief": "김유정 레더 재킷 카드뉴스 5장 · 같은 타입 쿠팡 상품 링크",
-     "time": "08:47",
-     "url": "https://www.threads.com/@wjddlfdid47/post/DglfoiHkwJY"
-    },
-    {
-     "account": "@wjddlfdid47",
-     "brief": "Bebeen 120 유아물티슈 120매×10개 · 62% 9,600원 특가",
-     "time": "12:40",
-     "url": "https://www.threads.com/@wjddlfdid47/post/Dgl6FuPE-bj"
-    },
-    {
-     "account": "@wjddlfdid",
-     "brief": "샘표 토장 1.9kg · 61% 8,780원 특가",
-     "time": "12:43",
-     "url": "https://www.threads.com/@wjddlfdid/post/Dgl6h3gkvh7"
+     "brief": "듀라셀 AA 건전지 20개입 · 22% 14,900원 특가",
+     "time": "07:17",
+     "url": "https://www.threads.com/@wjddlfdid/post/Dgn6HzqkiW_"
     }
    ],
-   "note": "07시 세타필 특가 · 카드뉴스 5장 · 골드박스 생필품 2건(물티슈·토장) — 상품사진 + 단축 링크(lptag=AF2131179) + 대가성 문구 · 문단 간격 유지 · 비로그인 HTTP 200 확인"
+   "note": "07시 인포크링크 특가 · 정가·할인가·핵심 포인트 · 문단 간격 유지 · 단축 링크(lptag=AF2131179) + 대가성 문구 · 상품 링크 카드 · 비로그인 HTTP 200 확인"
   },
   {
    "id": "naver",
    "title": "블로그 · WP · 티스토리",
    "emoji": "🟢",
-   "badge": "발행 7",
+   "badge": "발행 0",
    "tone": "green",
-   "items": [
-    {
-     "account": "티스토리 오늘 이슈",
-     "brief": "2027년 기초생활보장 생계급여 글",
-     "title": "2027년 기초생활보장 생계급여 875533원 소득인정액 계산과 신청 방법",
-     "time": "07:08",
-     "url": "https://ilyang4724.tistory.com/entry/2027%EB%85%84-%EA%B8%B0%EC%B4%88%EC%83%9D%ED%99%9C%EB%B3%B4%EC%9E%A5-%EC%83%9D%EA%B3%84%EA%B8%89%EC%97%AC-875533%EC%9B%90-%EC%86%8C%EB%93%9D%EC%9D%B8%EC%A0%95%EC%95%A1-%EA%B3%84%EC%82%B0%EA%B3%BC-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95"
-    },
-    {
-     "account": "티스토리 오늘 이슈",
-     "brief": "2027년 건강보험료율 동결·장기요양보험료 인상 글",
-     "title": "2027년 건강보험료율 7.19% 동결 장기요양보험료 0.9994% 인상 계산 방법",
-     "time": "11:48",
-     "url": "https://ilyang4724.tistory.com/entry/2027%EB%85%84-%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%A3%8C%EC%9C%A8-719-%EB%8F%99%EA%B2%B0-%EC%9E%A5%EA%B8%B0%EC%9A%94%EC%96%91%EB%B3%B4%ED%97%98%EB%A3%8C-09994-%EC%9D%B8%EC%83%81-%EA%B3%84%EC%82%B0-%EB%B0%A9%EB%B2%95"
-    },
-    {
-     "account": "티스토리 오늘 이슈",
-     "brief": "2026 국가건강검진 12월 31일 마감 · 사진 6장 · 표 3개 · FAQ 5문항 (라이프)",
-     "title": "2026 국가건강검진 12월 31일 마감 짝수년 출생자 대상과 암검진 주기 확인 방법",
-     "time": "15:57",
-     "url": "https://ilyang4724.tistory.com/entry/2026-%EA%B5%AD%EA%B0%80%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84-12%EC%9B%94-31%EC%9D%BC-%EB%A7%88%EA%B0%90-%EC%A7%9D%EC%88%98%EB%85%84-%EC%B6%9C%EC%83%9D%EC%9E%90-%EB%8C%80%EC%83%81%EA%B3%BC-%EC%95%94%EA%B2%80%EC%A7%84-%EC%A3%BC%EA%B8%B0-%ED%99%95%EC%9D%B8-%EB%B0%A9%EB%B2%95"
-    },
-    {
-     "account": "티스토리 오토 인사이드",
-     "brief": "테슬라 FSD 국내 도입 현황 · 사진 6장 · 표 3개 · FAQ 5문항 (테슬라)",
-     "title": "테슬라 FSD 국내 도입 언제 미국산만 되는 이유와 2027 전망",
-     "time": "16:30",
-     "url": "https://ilyang-auto.tistory.com/entry/%ED%85%8C%EC%8A%AC%EB%9D%BC-FSD-%EA%B5%AD%EB%82%B4-%EB%8F%84%EC%9E%85-%EC%96%B8%EC%A0%9C-%EB%AF%B8%EA%B5%AD%EC%82%B0%EB%A7%8C-%EB%90%98%EB%8A%94-%EC%9D%B4%EC%9C%A0%EC%99%80-2027-%EC%A0%84%EB%A7%9D"
-    },
-    {
-     "account": "티스토리 오토 인사이드",
-     "brief": "자율주행 레벨 0~5 기준·임시운행 허가 · 사진 6장 · 표 3개 · FAQ 5문항 (자율주행)",
-     "title": "자율주행 레벨 0부터 5까지 기준과 2026 국내 임시운행 허가 정리",
-     "time": "16:35",
-     "url": "https://ilyang-auto.tistory.com/entry/%EC%9E%90%EC%9C%A8%EC%A3%BC%ED%96%89-%EB%A0%88%EB%B2%A8-0%EB%B6%80%ED%84%B0-5%EA%B9%8C%EC%A7%80-%EA%B8%B0%EC%A4%80%EA%B3%BC-2026-%EA%B5%AD%EB%82%B4-%EC%9E%84%EC%8B%9C%EC%9A%B4%ED%96%89-%ED%97%88%EA%B0%80-%EC%A0%95%EB%A6%AC"
-    },
-    {
-     "account": "티스토리 오토 인사이드",
-     "brief": "2027 자동차 법규 달라지는 것 총정리 · 사진 6장 · 표 3개 · FAQ 5문항 (자동차 법규)",
-     "title": "2027 자동차 법규 달라지는 것 총정리 음주운전 처벌부터 전기차 검사까지",
-     "time": "19:46",
-     "url": "https://ilyang-auto.tistory.com/entry/2027-%EC%9E%90%EB%8F%99%EC%B0%A8-%EB%B2%95%EA%B7%9C-%EB%8B%AC%EB%9D%BC%EC%A7%80%EB%8A%94-%EA%B2%83-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EC%9D%8C%EC%A3%BC%EC%9A%B4%EC%A0%84-%EC%B2%98%EB%B2%8C%EB%B6%80%ED%84%B0-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EA%B2%80%EC%82%AC%EA%B9%8C%EC%A7%80"
-    },
-    {
-     "account": "티스토리 오토 인사이드",
-     "brief": "2027 국내 신차 출시 일정 총정리 · 사진 6장 · 표 2개 · FAQ 5문항 (신차 정보)",
-     "title": "2027년 국내 신차 출시 일정 총정리 전기차 하이브리드 선택 기준까지",
-     "time": "19:51",
-     "url": "https://ilyang-auto.tistory.com/entry/2027%EB%85%84-%EA%B5%AD%EB%82%B4-%EC%8B%A0%EC%B0%A8-%EC%B6%9C%EC%8B%9C-%EC%9D%BC%EC%A0%95-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EC%A0%84%EA%B8%B0%EC%B0%A8-%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C-%EC%84%A0%ED%83%9D-%EA%B8%B0%EC%A4%80%EA%B9%8C%EC%A7%80"
-    }
-   ],
-   "note": "애드센스 승인용 글 7편(오늘 이슈 3·오토 인사이드 4) · 네이버 정기 발행 일시정지"
+   "items": [],
+   "note": "오늘 07시 기준 발행 없음 · 네이버 정기 발행 일시정지"
   },
   {
    "id": "video",
    "title": "유튜브 · 클립",
    "emoji": "🎬",
-   "badge": "발행 3",
+   "badge": "발행 1",
    "tone": "gold",
    "items": [
     {
      "account": "유튜브 오늘이슈",
-     "brief": "쇼츠 48.9초 · 세타필 로션 61% 9,360원",
-     "time": "07:21",
-     "url": "https://youtube.com/shorts/BFJMRX4bJog"
-    },
-    {
-     "account": "유튜브 오늘이슈",
-     "brief": "커뮤니티 게시물 · '라이어' 최종회 카드 5장",
-     "time": "08:34",
-     "url": "https://www.youtube.com/post/UgkxecgzfThw59zFlLiPkrKUPBgemgVkOUcc"
-    },
-    {
-     "account": "유튜브 오늘이슈",
-     "brief": "커뮤니티 이미지 게시물 · 김유정 레더 재킷 카드뉴스 5장",
-     "time": "08:53",
-     "url": "https://www.youtube.com/post/UgkxsWhnVKoi9VF5IBJWasFAWiBsOanL8ESS"
+     "brief": "쇼츠 42.7초 · 듀라셀 AA 20개입 22% 14,900원",
+     "time": "07:15",
+     "url": "https://youtube.com/shorts/Pd09pHfgsSY"
     }
    ],
-   "note": "매일 07시 인포크링크 가동 · 상단 1번(강조·고정) 세타필 로션 61% 9,360원 카드, 이어서 티타늄 프라이팬·라이어 전기요 카드 + 유튜브·티스토리 바로가기"
+   "note": "매일 07시 인포크링크 가동 · 상단 1번(강조·고정) 듀라셀 AA 20개입 22% 14,900원, 이어서 티타늄 프라이팬·세타필·핫팩 카드 + 유튜브·티스토리 바로가기 · 설명란 프로필 링크 안내 + 고정 댓글"
   }
  ],
  "schedule": [
