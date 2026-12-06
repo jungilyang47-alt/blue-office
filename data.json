@@ -1,12 +1,12 @@
 {
  "date": "12.06",
- "updated": "2026-12-06T16:37:00+09:00",
+ "updated": "2026-12-06T19:58:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "티스토리 <b>오토 인사이드</b> 테슬라·자율주행 승인글 2편 발행,",
-   "사진 6장씩·표 3개·FAQ 5문항 · 오늘 <b>16건</b>"
+   "티스토리 <b>오토 인사이드</b> 자동차 법규·신차 정보 승인글 2편 발행,",
+   "사진 6장씩·표 2~3개·FAQ 5문항 · 오늘 <b>18건</b>"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "16",
+   "value": "18",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -108,7 +108,7 @@
    "id": "naver",
    "title": "블로그 · WP · 티스토리",
    "emoji": "🟢",
-   "badge": "발행 5",
+   "badge": "발행 7",
    "tone": "green",
    "items": [
     {
@@ -145,9 +145,23 @@
      "title": "자율주행 레벨 0부터 5까지 기준과 2026 국내 임시운행 허가 정리",
      "time": "16:35",
      "url": "https://ilyang-auto.tistory.com/entry/%EC%9E%90%EC%9C%A8%EC%A3%BC%ED%96%89-%EB%A0%88%EB%B2%A8-0%EB%B6%80%ED%84%B0-5%EA%B9%8C%EC%A7%80-%EA%B8%B0%EC%A4%80%EA%B3%BC-2026-%EA%B5%AD%EB%82%B4-%EC%9E%84%EC%8B%9C%EC%9A%B4%ED%96%89-%ED%97%88%EA%B0%80-%EC%A0%95%EB%A6%AC"
+    },
+    {
+     "account": "티스토리 오토 인사이드",
+     "brief": "2027 자동차 법규 달라지는 것 총정리 · 사진 6장 · 표 3개 · FAQ 5문항 (자동차 법규)",
+     "title": "2027 자동차 법규 달라지는 것 총정리 음주운전 처벌부터 전기차 검사까지",
+     "time": "19:46",
+     "url": "https://ilyang-auto.tistory.com/entry/2027-%EC%9E%90%EB%8F%99%EC%B0%A8-%EB%B2%95%EA%B7%9C-%EB%8B%AC%EB%9D%BC%EC%A7%80%EB%8A%94-%EA%B2%83-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EC%9D%8C%EC%A3%BC%EC%9A%B4%EC%A0%84-%EC%B2%98%EB%B2%8C%EB%B6%80%ED%84%B0-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EA%B2%80%EC%82%AC%EA%B9%8C%EC%A7%80"
+    },
+    {
+     "account": "티스토리 오토 인사이드",
+     "brief": "2027 국내 신차 출시 일정 총정리 · 사진 6장 · 표 2개 · FAQ 5문항 (신차 정보)",
+     "title": "2027년 국내 신차 출시 일정 총정리 전기차 하이브리드 선택 기준까지",
+     "time": "19:51",
+     "url": "https://ilyang-auto.tistory.com/entry/2027%EB%85%84-%EA%B5%AD%EB%82%B4-%EC%8B%A0%EC%B0%A8-%EC%B6%9C%EC%8B%9C-%EC%9D%BC%EC%A0%95-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EC%A0%84%EA%B8%B0%EC%B0%A8-%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C-%EC%84%A0%ED%83%9D-%EA%B8%B0%EC%A4%80%EA%B9%8C%EC%A7%80"
     }
    ],
-   "note": "애드센스 승인용 글 5편(오늘 이슈 3·오토 인사이드 2) · 네이버 정기 발행 일시정지"
+   "note": "애드센스 승인용 글 7편(오늘 이슈 3·오토 인사이드 4) · 네이버 정기 발행 일시정지"
   },
   {
    "id": "video",
