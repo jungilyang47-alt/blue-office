@@ -1,12 +1,12 @@
 {
  "date": "12.06",
- "updated": "2026-12-06T11:50:00+09:00",
+ "updated": "2026-12-06T12:44:13+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "오늘 <b>카드뉴스 2건</b>(1·2번) 게시 완료,",
-   "쿠팡 제휴 링크·인포크링크까지 반영"
+   "스레드 두 계정에 <b>골드박스 생필품 2건</b> 게시 완료,",
+   "물티슈 62%·토장 61% · 덕분에 오늘 <b>13건</b>"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "11",
+   "value": "13",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -68,7 +68,7 @@
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 3",
+   "badge": "발행 5",
    "tone": "blue",
    "items": [
     {
@@ -88,9 +88,21 @@
      "brief": "김유정 레더 재킷 카드뉴스 5장 · 같은 타입 쿠팡 상품 링크",
      "time": "08:47",
      "url": "https://www.threads.com/@wjddlfdid47/post/DglfoiHkwJY"
+    },
+    {
+     "account": "@wjddlfdid47",
+     "brief": "Bebeen 120 유아물티슈 120매×10개 · 62% 9,600원 특가",
+     "time": "12:40",
+     "url": "https://www.threads.com/@wjddlfdid47/post/Dgl6FuPE-bj"
+    },
+    {
+     "account": "@wjddlfdid",
+     "brief": "샘표 토장 1.9kg · 61% 8,780원 특가",
+     "time": "12:43",
+     "url": "https://www.threads.com/@wjddlfdid/post/Dgl6h3gkvh7"
     }
    ],
-   "note": "07시 세타필 특가 글 + 카드뉴스 5장 · 링크 카드·대가성 문구 · 비로그인 HTTP 200 확인"
+   "note": "07시 세타필 특가 · 카드뉴스 5장 · 골드박스 생필품 2건(물티슈·토장) — 상품사진 + 단축 링크(lptag=AF2131179) + 대가성 문구 · 문단 간격 유지 · 비로그인 HTTP 200 확인"
   },
   {
    "id": "naver",
