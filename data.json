@@ -1,216 +1,228 @@
 {
- "date": "12.07",
- "updated": "2026-12-07T13:10:00+09:00",
- "live": true,
- "bubble": {
-  "speaker": "블루",
-  "lines": [
-   "13:08 <b>스레드</b> 골드박스 특가 2건 — 액츠 캡슐세제 15,900원(@wjddlfdid47),",
-   "어메이징오트 15,380원(@wjddlfdid) · 오늘 <b>13건</b> 발행"
+  "date": "12.07",
+  "updated": "2026-12-07T15:11:19+09:00",
+  "live": true,
+  "bubble": {
+    "speaker": "블루",
+    "lines": [
+      "14:49 <b>1번 jiy4_7</b> 연예 제휴 카드뉴스 — tvN <b>'두 번째 시그널'</b> 오늘 밤 10시 첫 방송,",
+      "무선 이어폰 28,800원 · 인스타·스레드 2곳 게시(유튜브 게시 보류) · 오늘 <b>15건</b>"
+    ]
+  },
+  "summary": [
+    {
+      "value": "3",
+      "unit": "채널",
+      "label": "가동",
+      "tone": "green"
+    },
+    {
+      "value": "15",
+      "unit": "건",
+      "label": "오늘 발행",
+      "tone": "ink"
+    },
+    {
+      "value": "0",
+      "unit": "건",
+      "label": "예약 대기",
+      "tone": "gold"
+    },
+    {
+      "value": "0",
+      "unit": "",
+      "label": "임시저장",
+      "tone": "gray"
+    }
+  ],
+  "channels": [
+    {
+      "id": "instagram",
+      "title": "인스타그램",
+      "emoji": "📷",
+      "badge": "발행 4",
+      "tone": "pink",
+      "items": [
+        {
+          "account": "인스타 1번 jiy4_7",
+          "brief": "듀라셀 AA 건전지 20개입 · 22% 14,900원 릴스",
+          "time": "07:19",
+          "url": "https://www.instagram.com/jiy4_7/reel/Dgn6VSsBM-F/"
+        },
+        {
+          "account": "인스타 1번 jiy4_7",
+          "brief": "음문석 'AAA 2026' 5만 명 앞 청혼 카드뉴스 · 각인 커플링 9,900원",
+          "time": "08:29",
+          "url": "https://www.instagram.com/p/DgoCIy5k3Q3/"
+        },
+        {
+          "account": "인스타 2번 wjddlfdid47",
+          "brief": "송혜교 페이스 타월 카드뉴스 · 수건 대신 일회용 페이스타올 7,900원",
+          "time": "08:57",
+          "url": "https://www.instagram.com/p/DgoF_3cEseA/"
+        },
+        {
+          "account": "인스타 1번 jiy4_7",
+          "brief": "'두 번째 시그널' 10년 만의 귀환 카드뉴스 · 무선 이어폰 28,800원",
+          "time": "14:49",
+          "url": "https://www.instagram.com/p/Dgot1-qk-F1/"
+        }
+      ],
+      "note": "오후 요청분 · 1번 연예 제휴 카드뉴스. 자르기 원본(4:5)·Facebook 공유 OFF·전체 공개·AI 레이블 OFF · 캡션 문단 간격 유지·프로필 링크 안내·대가성 문구·해시태그 10개 · 카드 5번에 '프로필 링크에서 확인하세요!' 배너 포함"
+    },
+    {
+      "id": "threads",
+      "title": "스레드",
+      "emoji": "🧵",
+      "badge": "발행 6",
+      "tone": "blue",
+      "items": [
+        {
+          "account": "@wjddlfdid",
+          "brief": "듀라셀 AA 건전지 20개입 · 22% 14,900원 특가",
+          "time": "07:17",
+          "url": "https://www.threads.com/@wjddlfdid/post/Dgn6HzqkiW_"
+        },
+        {
+          "account": "@wjddlfdid",
+          "brief": "음문석 5만 명 앞 청혼 → 내년 1월 결혼 · 카드 5장",
+          "time": "08:32",
+          "url": "https://www.threads.com/@wjddlfdid/post/DgoCjk-ko85"
+        },
+        {
+          "account": "@wjddlfdid47",
+          "brief": "송혜교 페이스 타월 · 수건 대신 · 카드 5장",
+          "time": "09:07",
+          "url": "https://www.threads.com/@wjddlfdid47/post/DgoGY1tk68b"
+        },
+        {
+          "account": "@wjddlfdid47",
+          "brief": "액츠 실내건조 컴팩트 캡슐세제 50개입 · 38% 15,900원 특가",
+          "time": "12:52",
+          "url": "https://www.threads.com/@wjddlfdid47/post/Dgof2GfE4y4"
+        },
+        {
+          "account": "@wjddlfdid",
+          "brief": "어메이징오트 오리지널 190ml×24 · 57% 15,380원 특가",
+          "time": "13:08",
+          "url": "https://www.threads.com/@wjddlfdid/post/Dgoh-agkgB3"
+        },
+        {
+          "account": "@wjddlfdid",
+          "brief": "'두 번째 시그널' 첫 방송 · 카드 5장 · 무선 이어폰 28,800원",
+          "time": "14:51",
+          "url": "https://www.threads.com/@wjddlfdid/post/DgouDf6EtEm"
+        }
+      ],
+      "note": "07시 인포크링크 특가 · 정가·할인가·핵심 포인트 · 문단 간격 유지 · 단축 링크(lptag=AF2131179) + 대가성 문구 · 상품 링크 카드 · 비로그인 HTTP 200 확인"
+    },
+    {
+      "id": "naver",
+      "title": "블로그 · WP · 티스토리",
+      "emoji": "🟢",
+      "badge": "발행 3",
+      "tone": "green",
+      "items": [
+        {
+          "account": "블로그스팟 액티브 시니어",
+          "brief": "퇴직 후 건강보험 임의계속가입 36개월 신청기한 · 보험료 50퍼센트 경감 · 6,330자",
+          "time": "10:33",
+          "url": "https://ilyang47.blogspot.com/2026/12/36-50.html"
+        },
+        {
+          "account": "티스토리 오늘 이슈",
+          "brief": "청년미래적금 2027년 소득요건 폐지 · 우대형 기여금 15퍼센트 · 5,153자",
+          "time": "10:44",
+          "url": "https://ilyang4724.tistory.com/entry/%EC%B2%AD%EB%85%84%EB%AF%B8%EB%9E%98%EC%A0%81%EA%B8%88-2027%EB%85%84-%EC%86%8C%EB%93%9D%EC%9A%94%EA%B1%B4-%ED%8F%90%EC%A7%80-%EC%9A%B0%EB%8C%80%ED%98%95-%EA%B8%B0%EC%97%AC%EA%B8%88-15%ED%8D%BC%EC%84%BC%ED%8A%B8-3%EC%B0%A8-%EB%AA%A8%EC%A7%91-%EC%9D%BC%EC%A0%95%EA%B3%BC-%EA%B0%80%EC%9E%85-%EC%A1%B0%EA%B1%B4"
+        },
+        {
+          "account": "티스토리 오토 인사이드",
+          "brief": "2027년 전기차 보조금 43만 대·개별소비세 감면 200만 원 · 테슬라 모델 Y 모델 3 실구매가 · 5,496자",
+          "time": "10:59",
+          "url": "https://ilyang-auto.tistory.com/entry/2027%EB%85%84-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EB%B3%B4%EC%A1%B0%EA%B8%88%EA%B3%BC-%EA%B0%9C%EB%B3%84%EC%86%8C%EB%B9%84%EC%84%B8-%EA%B0%90%EB%A9%B4-%EC%B6%95%EC%86%8C-%ED%85%8C%EC%8A%AC%EB%9D%BC-%EB%AA%A8%EB%8D%B8-Y-%EB%AA%A8%EB%8D%B8-3-%EC%8B%A4%EA%B5%AC%EB%A7%A4%EA%B0%80-%EA%B3%84%EC%82%B0"
+        }
+      ],
+      "note": "10:33 블로그스팟 승인글 · 10:44 오늘 이슈 청년미래적금 · 10:59 오토 인사이드 2027 전기차 보조금(테슬라 카테고리, 표 3개·FAQ 5문항·사진 6장·태그 10개·제휴 0건, 대표이미지 모델 Y) · 네이버 정기 발행은 일시정지 유지"
+    },
+    {
+      "id": "video",
+      "title": "유튜브 · 클립",
+      "emoji": "🎬",
+      "badge": "발행 2",
+      "tone": "gold",
+      "items": [
+        {
+          "account": "유튜브 오늘이슈",
+          "brief": "쇼츠 42.7초 · 듀라셀 AA 20개입 22% 14,900원",
+          "time": "07:15",
+          "url": "https://youtube.com/shorts/Pd09pHfgsSY"
+        },
+        {
+          "account": "유튜브 오늘이슈",
+          "brief": "커뮤니티 게시물 · 음문석 청혼 카드뉴스 5장 · 각인 커플링 9,900원",
+          "time": "08:35",
+          "url": "https://www.youtube.com/post/UgkxupPW84moa7tG-unWTFDebLmpmMOnVc_q"
+        }
+      ],
+      "note": "매일 07시 인포크링크 가동 · 상단 1번(강조·고정) 듀라셀 AA 20개입 22% 14,900원, 이어서 송혜교 페이스 타월·각인 커플링·티타늄 프라이팬·세타필 카드 + 유튜브·티스토리 바로가기 · 설명란 프로필 링크 안내 + 고정 댓글. ※ 2번 카드뉴스 유튜브 커뮤니티 게시물은 2회 시도 후에도 채널에 노출되지 않아 재확인 필요"
+    }
+  ],
+  "schedule": [
+    {
+      "time": "매일 07:00",
+      "title": "인포크링크 특가 쇼츠·스레드 발행",
+      "status": "가동중",
+      "state": "active"
+    },
+    {
+      "time": "08 · 13 · 18시",
+      "title": "티스토리 오늘 이슈 (엔터·경제복지·자동차)",
+      "status": "일시정지",
+      "state": "paused"
+    },
+    {
+      "time": "정기 발행",
+      "title": "네이버 블로그 (wjddlfdid47 · ilyang4724)",
+      "status": "일시정지",
+      "state": "paused"
+    },
+    {
+      "time": "07:35·12:30·18:30·21:30",
+      "title": "Blue Office 현황판 자동 갱신",
+      "status": "가동중",
+      "state": "active"
+    }
+  ],
+  "checks": [
+    {
+      "title": "티스토리 오토 인사이드 애드센스 심사",
+      "detail": "12-06 19:57 검토 요청 · '준비 중' · 승인글 5편 발행 완료",
+      "state": "open"
+    },
+    {
+      "title": "자동차 블로그(ilyang4724) 임시저장 1건",
+      "detail": "발행 대기 중 · 확인 후 발행 여부 결정",
+      "state": "open"
+    },
+    {
+      "title": "티스토리 BYD Ti 7 검토중 사진 2장 교체 여부",
+      "detail": "이미지 교체 여부 확인 필요",
+      "state": "open"
+    },
+    {
+      "title": "워드프레스 데일리 양스 애드센스 연결",
+      "detail": "무료 요금제라 head 코드·ads.txt 삽입 불가 · 요금제 변경 또는 대안 필요",
+      "state": "open"
+    },
+    {
+      "title": "티스토리 오늘 이슈 애드센스 재검토",
+      "detail": "'가치가 별로 없는 콘텐츠' 사유 · 승인용 글 더 쌓은 뒤 재검토 요청",
+      "state": "open"
+    },
+    {
+      "title": "티스토리 WORLD story(ilyang47) 다음 검색 누락 문의",
+      "detail": "cs.daum.net 접수 완료 · ilyang47@hanmail.net 답변 대기",
+      "state": "open"
+    }
   ]
- },
- "summary": [
-  {
-   "value": "3",
-   "unit": "채널",
-   "label": "가동",
-   "tone": "green"
-  },
-  {
-   "value": "13",
-   "unit": "건",
-   "label": "오늘 발행",
-   "tone": "ink"
-  },
-  {
-   "value": "0",
-   "unit": "건",
-   "label": "예약 대기",
-   "tone": "gold"
-  },
-  {
-   "value": "0",
-   "unit": "",
-   "label": "임시저장",
-   "tone": "gray"
-  }
- ],
- "channels": [
-  {
-   "id": "instagram",
-   "title": "인스타그램",
-   "emoji": "📷",
-   "badge": "발행 3",
-   "tone": "pink",
-   "items": [
-    {
-     "account": "인스타 1번 jiy4_7",
-     "brief": "듀라셀 AA 건전지 20개입 · 22% 14,900원 릴스",
-     "time": "07:19",
-     "url": "https://www.instagram.com/jiy4_7/reel/Dgn6VSsBM-F/"
-    },
-    {
-     "account": "인스타 1번 jiy4_7",
-     "brief": "음문석 'AAA 2026' 5만 명 앞 청혼 카드뉴스 · 각인 커플링 9,900원",
-     "time": "08:29",
-     "url": "https://www.instagram.com/p/DgoCIy5k3Q3/"
-    },
-    {
-     "account": "인스타 2번 wjddlfdid47",
-     "brief": "송혜교 페이스 타월 카드뉴스 · 수건 대신 일회용 페이스타올 7,900원",
-     "time": "08:57",
-     "url": "https://www.instagram.com/p/DgoF_3cEseA/"
-    }
-   ],
-   "note": "08:15 정기 실행 · 1번 연예 제휴 카드뉴스. 자르기 원본(4:5)·Facebook 공유 OFF·전체 공개·AI 레이블 OFF · 캡션 문단 간격 유지·프로필 링크 안내·대가성 문구·해시태그 10개 · 카드 5번에 '프로필 링크에서 확인하세요!' 배너 포함"
-  },
-  {
-   "id": "threads",
-   "title": "스레드",
-   "emoji": "🧵",
-   "badge": "발행 5",
-   "tone": "blue",
-   "items": [
-    {
-     "account": "@wjddlfdid",
-     "brief": "듀라셀 AA 건전지 20개입 · 22% 14,900원 특가",
-     "time": "07:17",
-     "url": "https://www.threads.com/@wjddlfdid/post/Dgn6HzqkiW_"
-    },
-    {
-     "account": "@wjddlfdid",
-     "brief": "음문석 5만 명 앞 청혼 → 내년 1월 결혼 · 카드 5장",
-     "time": "08:32",
-     "url": "https://www.threads.com/@wjddlfdid/post/DgoCjk-ko85"
-    },
-    {
-     "account": "@wjddlfdid47",
-     "brief": "송혜교 페이스 타월 · 수건 대신 · 카드 5장",
-     "time": "09:07",
-     "url": "https://www.threads.com/@wjddlfdid47/post/DgoGY1tk68b"
-    },
-    {
-     "account": "@wjddlfdid47",
-     "brief": "액츠 실내건조 컴팩트 캡슐세제 50개입 · 38% 15,900원 특가",
-     "time": "12:52",
-     "url": "https://www.threads.com/@wjddlfdid47/post/Dgof2GfE4y4"
-    },
-    {
-     "account": "@wjddlfdid",
-     "brief": "어메이징오트 오리지널 190ml×24 · 57% 15,380원 특가",
-     "time": "13:08",
-     "url": "https://www.threads.com/@wjddlfdid/post/Dgoh-agkgB3"
-    }
-   ],
-   "note": "07시 인포크링크 특가 · 정가·할인가·핵심 포인트 · 문단 간격 유지 · 단축 링크(lptag=AF2131179) + 대가성 문구 · 상품 링크 카드 · 비로그인 HTTP 200 확인"
-  },
-  {
-   "id": "naver",
-   "title": "블로그 · WP · 티스토리",
-   "emoji": "🟢",
-   "badge": "발행 3",
-   "tone": "green",
-   "items": [
-    {
-     "account": "블로그스팟 액티브 시니어",
-     "brief": "퇴직 후 건강보험 임의계속가입 36개월 신청기한 · 보험료 50퍼센트 경감 · 6,330자",
-     "time": "10:33",
-     "url": "https://ilyang47.blogspot.com/2026/12/36-50.html"
-    },
-    {
-     "account": "티스토리 오늘 이슈",
-     "brief": "청년미래적금 2027년 소득요건 폐지 · 우대형 기여금 15퍼센트 · 5,153자",
-     "time": "10:44",
-     "url": "https://ilyang4724.tistory.com/entry/%EC%B2%AD%EB%85%84%EB%AF%B8%EB%9E%98%EC%A0%81%EA%B8%88-2027%EB%85%84-%EC%86%8C%EB%93%9D%EC%9A%94%EA%B1%B4-%ED%8F%90%EC%A7%80-%EC%9A%B0%EB%8C%80%ED%98%95-%EA%B8%B0%EC%97%AC%EA%B8%88-15%ED%8D%BC%EC%84%BC%ED%8A%B8-3%EC%B0%A8-%EB%AA%A8%EC%A7%91-%EC%9D%BC%EC%A0%95%EA%B3%BC-%EA%B0%80%EC%9E%85-%EC%A1%B0%EA%B1%B4"
-    },
-    {
-     "account": "티스토리 오토 인사이드",
-     "brief": "2027년 전기차 보조금 43만 대·개별소비세 감면 200만 원 · 테슬라 모델 Y 모델 3 실구매가 · 5,496자",
-     "time": "10:59",
-     "url": "https://ilyang-auto.tistory.com/entry/2027%EB%85%84-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EB%B3%B4%EC%A1%B0%EA%B8%88%EA%B3%BC-%EA%B0%9C%EB%B3%84%EC%86%8C%EB%B9%84%EC%84%B8-%EA%B0%90%EB%A9%B4-%EC%B6%95%EC%86%8C-%ED%85%8C%EC%8A%AC%EB%9D%BC-%EB%AA%A8%EB%8D%B8-Y-%EB%AA%A8%EB%8D%B8-3-%EC%8B%A4%EA%B5%AC%EB%A7%A4%EA%B0%80-%EA%B3%84%EC%82%B0"
-    }
-   ],
-   "note": "10:33 블로그스팟 승인글 · 10:44 오늘 이슈 청년미래적금 · 10:59 오토 인사이드 2027 전기차 보조금(테슬라 카테고리, 표 3개·FAQ 5문항·사진 6장·태그 10개·제휴 0건, 대표이미지 모델 Y) · 네이버 정기 발행은 일시정지 유지"
-  },
-  {
-   "id": "video",
-   "title": "유튜브 · 클립",
-   "emoji": "🎬",
-   "badge": "발행 2",
-   "tone": "gold",
-   "items": [
-    {
-     "account": "유튜브 오늘이슈",
-     "brief": "쇼츠 42.7초 · 듀라셀 AA 20개입 22% 14,900원",
-     "time": "07:15",
-     "url": "https://youtube.com/shorts/Pd09pHfgsSY"
-    },
-    {
-     "account": "유튜브 오늘이슈",
-     "brief": "커뮤니티 게시물 · 음문석 청혼 카드뉴스 5장 · 각인 커플링 9,900원",
-     "time": "08:35",
-     "url": "https://www.youtube.com/post/UgkxupPW84moa7tG-unWTFDebLmpmMOnVc_q"
-    }
-   ],
-   "note": "매일 07시 인포크링크 가동 · 상단 1번(강조·고정) 듀라셀 AA 20개입 22% 14,900원, 이어서 송혜교 페이스 타월·각인 커플링·티타늄 프라이팬·세타필 카드 + 유튜브·티스토리 바로가기 · 설명란 프로필 링크 안내 + 고정 댓글. ※ 2번 카드뉴스 유튜브 커뮤니티 게시물은 2회 시도 후에도 채널에 노출되지 않아 재확인 필요"
-  }
- ],
- "schedule": [
-  {
-   "time": "매일 07:00",
-   "title": "인포크링크 특가 쇼츠·스레드 발행",
-   "status": "가동중",
-   "state": "active"
-  },
-  {
-   "time": "08 · 13 · 18시",
-   "title": "티스토리 오늘 이슈 (엔터·경제복지·자동차)",
-   "status": "일시정지",
-   "state": "paused"
-  },
-  {
-   "time": "정기 발행",
-   "title": "네이버 블로그 (wjddlfdid47 · ilyang4724)",
-   "status": "일시정지",
-   "state": "paused"
-  },
-  {
-   "time": "07:35·12:30·18:30·21:30",
-   "title": "Blue Office 현황판 자동 갱신",
-   "status": "가동중",
-   "state": "active"
-  }
- ],
- "checks": [
-  {
-   "title": "티스토리 오토 인사이드 애드센스 심사",
-   "detail": "12-06 19:57 검토 요청 · '준비 중' · 승인글 5편 발행 완료",
-   "state": "open"
-  },
-  {
-   "title": "자동차 블로그(ilyang4724) 임시저장 1건",
-   "detail": "발행 대기 중 · 확인 후 발행 여부 결정",
-   "state": "open"
-  },
-  {
-   "title": "티스토리 BYD Ti 7 검토중 사진 2장 교체 여부",
-   "detail": "이미지 교체 여부 확인 필요",
-   "state": "open"
-  },
-  {
-   "title": "워드프레스 데일리 양스 애드센스 연결",
-   "detail": "무료 요금제라 head 코드·ads.txt 삽입 불가 · 요금제 변경 또는 대안 필요",
-   "state": "open"
-  },
-  {
-   "title": "티스토리 오늘 이슈 애드센스 재검토",
-   "detail": "'가치가 별로 없는 콘텐츠' 사유 · 승인용 글 더 쌓은 뒤 재검토 요청",
-   "state": "open"
-  },
-  {
-   "title": "티스토리 WORLD story(ilyang47) 다음 검색 누락 문의",
-   "detail": "cs.daum.net 접수 완료 · ilyang47@hanmail.net 답변 대기",
-   "state": "open"
-  }
- ]
 }
