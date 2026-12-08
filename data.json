@@ -1,12 +1,12 @@
 {
  "date": "12.09",
- "updated": "2026-12-09T05:31:00+09:00",
+ "updated": "2026-12-09T05:36:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "티스토리 <b>오늘 이슈</b>에 2027년 기초연금 38만원 글,",
-   "오늘 <b>1건</b> 발행"
+   "티스토리 <b>오토 인사이드</b>에 페달 오조작 방지장치 글,",
+   "오늘 <b>2건</b> 발행"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "1",
+   "value": "2",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -58,9 +58,16 @@
    "id": "naver",
    "title": "블로그 · WP · 티스토리",
    "emoji": "🟢",
-   "badge": "발행 1",
+   "badge": "발행 2",
    "tone": "green",
    "items": [
+    {
+     "account": "티스토리 오토 인사이드",
+     "brief": "페달 오조작 방지장치 12월 17일 시행 튜닝 승인 면제 인증 기준 지원 조건 · 자동차 법규 · 5,364자·표 3개·사진 6장·태그 10개",
+     "title": "페달 오조작 방지장치 12월 17일 시행 튜닝 승인 면제 인증 기준 지원 조건",
+     "time": "05:30",
+     "url": "https://ilyang-auto.tistory.com/entry/%ED%8E%98%EB%8B%AC-%EC%98%A4%EC%A1%B0%EC%9E%91-%EB%B0%A9%EC%A7%80%EC%9E%A5%EC%B9%98-12%EC%9B%94-17%EC%9D%BC-%EC%8B%9C%ED%96%89-%ED%8A%9C%EB%8B%9D-%EC%8A%B9%EC%9D%B8-%EB%A9%B4%EC%A0%9C-%EC%9D%B8%EC%A6%9D-%EA%B8%B0%EC%A4%80-%EC%A7%80%EC%9B%90-%EC%A1%B0%EA%B1%B4"
+    },
     {
      "account": "티스토리 오늘 이슈",
      "brief": "2027년 기초연금 월 38만원 인상 저소득 어르신 부부 감액 완화 대상과 신청 방법 · 라이프 · 5,144자·표 3개·사진 6장·태그 10개",
@@ -69,7 +76,7 @@
      "url": "https://ilyang4724.tistory.com/entry/2027%EB%85%84-%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B8%88-%EC%9B%94-38%EB%A7%8C%EC%9B%90-%EC%9D%B8%EC%83%81-%EC%A0%80%EC%86%8C%EB%93%9D-%EC%96%B4%EB%A5%B4%EC%8B%A0-%EB%B6%80%EB%B6%80-%EA%B0%90%EC%95%A1-%EC%99%84%ED%99%94-%EB%8C%80%EC%83%81%EA%B3%BC-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95"
     }
    ],
-   "note": "05:24 티스토리 오늘 이슈 라이프 「2027년 기초연금 월 38만원 인상 저소득 어르신 부부 감액 완화 대상과 신청 방법」 발행(149번째 글) → https://ilyang4724.tistory.com/entry/2027%EB%85%84-%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B8%88-%EC%9B%94-38%EB%A7%8C%EC%9B%90-%EC%9D%B8%EC%83%81-%EC%A0%80%EC%86%8C%EB%93%9D-%EC%96%B4%EB%A5%B4%EC%8B%A0-%EB%B6%80%EB%B6%80-%EA%B0%90%EC%95%A1-%EC%99%84%ED%99%94-%EB%8C%80%EC%83%81%EA%B3%BC-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95 · 비로그인 HTTP 200·사진 6장 정상(검토중 0)·표 3개·태그 10개·대표이미지 첫 사진 · 애드센스 승인글"
+   "note": "05:30 티스토리 <b>오토 인사이드</b> 자동차 법규 「페달 오조작 방지장치 12월 17일 시행 튜닝 승인 면제 인증 기준 지원 조건」 발행(7번째 글) → https://ilyang-auto.tistory.com/entry/%ED%8E%98%EB%8B%AC-%EC%98%A4%EC%A1%B0%EC%9E%91-%EB%B0%A9%EC%A7%80%EC%9E%A5%EC%B9%98-12%EC%9B%94-17%EC%9D%BC-%EC%8B%9C%ED%96%89-%ED%8A%9C%EB%8B%9D-%EC%8A%B9%EC%9D%B8-%EB%A9%B4%EC%A0%9C-%EC%9D%B8%EC%A6%9D-%EA%B8%B0%EC%A4%80-%EC%A7%80%EC%9B%90-%EC%A1%B0%EA%B1%B4 · HTTP 200·사진 6장 정상(검토중 0)·표 3개·태그 10개·대표이미지 첫 사진 · 애드센스 승인글. 05:24 티스토리 오늘 이슈 라이프 「2027년 기초연금 월 38만원 인상 저소득 어르신 부부 감액 완화 대상과 신청 방법」 발행(149번째 글) → https://ilyang4724.tistory.com/entry/2027%EB%85%84-%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B8%88-%EC%9B%94-38%EB%A7%8C%EC%9B%90-%EC%9D%B8%EC%83%81-%EC%A0%80%EC%86%8C%EB%93%9D-%EC%96%B4%EB%A5%B4%EC%8B%A0-%EB%B6%80%EB%B6%80-%EA%B0%90%EC%95%A1-%EC%99%84%ED%99%94-%EB%8C%80%EC%83%81%EA%B3%BC-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95 · 비로그인 HTTP 200·사진 6장 정상(검토중 0)·표 3개·태그 10개·대표이미지 첫 사진 · 애드센스 승인글"
   },
   {
    "id": "video",
