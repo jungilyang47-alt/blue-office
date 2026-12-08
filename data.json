@@ -1,12 +1,12 @@
 {
  "date": "12.09",
- "updated": "2026-12-09T07:56:30+09:00",
+ "updated": "2026-12-09T08:45:24+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "피죤 섬유유연제 3.1L×4개 <b>36% 17,900원</b> 특가 쇼츠,",
-   "인스타·스레드 게시 · <b>유튜브는 업로드 지연</b>"
+   "은혼식 밥상 그 꽁치 <b>1kg 11,900원</b> 카드뉴스,",
+   "인스타 1번·스레드 <b>게시 완료</b> · 인포크링크 3번째 카드"
   ]
  },
  "summary": [
@@ -17,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "4",
+   "value": "6",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -40,9 +40,15 @@
    "id": "instagram",
    "title": "인스타그램",
    "emoji": "📷",
-   "badge": "발행 1",
+   "badge": "발행 2",
    "tone": "pink",
    "items": [
+    {
+     "account": "인스타 1번 jiy4_7",
+     "brief": "08:35 연예 카드뉴스 · 장현성·양희정 은혼식·8년 각방·갱년기 고백 · 비비수산 원양산 꽁치 1kg 11,900원 · 카드 5장 · 프로필 링크 문구",
+     "time": "08:35",
+     "url": "https://www.instagram.com/p/DgtMcVKEyzz/"
+    },
     {
      "account": "인스타 1번 jiy4_7",
      "brief": "07시 인포크링크 특가 쇼츠 · 릴스 48.2초 · 피죤 강력탈취 섬유유연제 3.1L×4개 36% 17,900원 · 프로필 링크 안내·대가성 문구",
@@ -50,15 +56,21 @@
      "url": "https://www.instagram.com/jiy4_7/reel/DgtDyNhpVsv/"
     }
    ],
-   "note": "07:22 인포크링크 특가 쇼츠(1번 릴스) 게시 · 08:15 카드뉴스 흐름 유지(유튜브 커뮤니티 게시물만 중단)"
+   "note": "07:22 인포크링크 특가 쇼츠(1번 릴스) · 08:35 연예 제휴 카드뉴스 5장(자르기 원본·FB 공유 OFF·전체 공개·문단 간격 유지) · 08:15 카드뉴스 흐름 유지(유튜브 커뮤니티 게시물만 중단)"
   },
   {
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 1",
+   "badge": "발행 2",
    "tone": "blue",
    "items": [
+    {
+     "account": "스레드 @wjddlfdid",
+     "brief": "08:39 연예 카드뉴스 · 장현성·양희정 은혼식 · 꽁치 1kg 11,900원 · 카드 5장 + 본문(문단 유지·단축 링크·대가성 문구)",
+     "time": "08:39",
+     "url": "https://www.threads.com/@wjddlfdid/post/DgtM8L-EvPi"
+    },
     {
      "account": "스레드 @wjddlfdid",
      "brief": "피죤 강력탈취 섬유유연제 3.1L×4개 · 36% 17,900원 · 사진 1장 · 문단 4개 · 단축 링크",
@@ -66,7 +78,7 @@
      "url": "https://www.threads.com/@wjddlfdid/post/DgtD_HTElex"
     }
    ],
-   "note": "07:20 @wjddlfdid 특가 1건 게시(사진 먼저 첨부 후 본문, 비로그인 200)"
+   "note": "07:20 @wjddlfdid 특가 1건 · 08:39 카드뉴스 5장 게시(미디어 먼저 첨부 후 본문, 비로그인 200)"
   },
   {
    "id": "naver",
