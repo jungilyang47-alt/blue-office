@@ -1,13 +1,12 @@
 {
  "date": "12.08",
- "updated": "2026-12-08T11:15:00+09:00",
+ "updated": "2026-12-08T12:42:00+09:00",
  "live": true,
  "bubble": {
   "speaker": "블루",
   "lines": [
-   "11:10 <b>티스토리 오토 인사이드</b> 2027 자동차보험 8주룰·향후치료비 승인글 1편 공개 발행 — 5,517자·표 3개·사진 6장,",
-   "<b>오늘 발행 10건</b> · 가동 4채널",
-   "유튜브 커뮤니티 게시물만 중단(12-08) · 쇼츠·인스타·스레드·블로그는 그대로"
+   "12:37 <b>스레드 골드박스 특가</b> 2건 — 코멧 키친타월 11,770원·초록매실 제로 11,750원,",
+   "<b>오늘 발행 12건</b> · 스레드 5건"
   ]
  },
  "summary": [
@@ -18,7 +17,7 @@
    "tone": "green"
   },
   {
-   "value": "10",
+   "value": "12",
    "unit": "건",
    "label": "오늘 발행",
    "tone": "ink"
@@ -69,7 +68,7 @@
    "id": "threads",
    "title": "스레드",
    "emoji": "🧵",
-   "badge": "발행 3",
+   "badge": "발행 5",
    "tone": "blue",
    "items": [
     {
@@ -89,9 +88,21 @@
      "brief": "이해리 그린티 허니 바디크림 카드뉴스 5장 · 본문 351자(500자 이내) · 17,720원",
      "time": "08:53",
      "url": "https://www.threads.com/@wjddlfdid47/post/Dgqp50XE2LN"
+    },
+    {
+     "account": "스레드 @wjddlfdid47",
+     "brief": "코멧 2겹 키친타월 150매 8롤 2개 · 48% 11,770원 · 사진 1장 · 문단 4개",
+     "time": "12:34",
+     "url": "https://www.threads.com/@wjddlfdid47/post/DgrDoTLky0C"
+    },
+    {
+     "account": "스레드 @wjddlfdid",
+     "brief": "초록매실 스파클링 제로 350ml 20개 · 34% 11,750원 · 사진 1장 · 문단 4개",
+     "time": "12:37",
+     "url": "https://www.threads.com/@wjddlfdid/post/DgrD5D6kkVw"
     }
    ],
-   "note": "09:09 스레드 @wjddlfdid 07시 특가(가그린 제로 1.2L 두 통 42% 13,800원) 게시 — 사진 1장·본문 293자·문단 4개 유지 → https://www.threads.com/@wjddlfdid/post/Dgqro_cknJC · 09:10 스레드 @wjddlfdid 1번 카드뉴스(김연경2 9회·4,000석 2분 매진) 게시 — 카드 5장·본문 359자·문단 유지 → https://www.threads.com/@wjddlfdid/post/DgqrzcLEtiC · 두 글 비로그인 curl 200 확인 · 08:53 스레드 @wjddlfdid47 게시(카드 5장·본문 351자·문단 유지·링크 미리보기 삭제) · 12.08 보류 이력: 07시 특가 스레드(@wjddlfdid) 세션이 @wjddlfdid47로 잡혀 로그아웃 후 재로그인 → Meta reCAPTCHA 'Cannot contact reCAPTCHA' 2회 차단(위젯 로드 실패), 08:39 1번(@wjddlfdid) threads.com 직접 로그인(01065748410) 3회도 동일 → 보류 → 09:05 로그인이 풀린 세션을 넘겨받아 위 2건 게시 완료. 본문·이미지: work/inpock-1208/, work/insta-cardnews-1208-1/ · 참고: 스레드 작성창에서 본문을 먼저 입력하면 '미디어 첨부' 버튼이 사라져 사진을 붙일 수 없음 — 사진 먼저 첨부 후 본문 입력 순서로 게시해야 함"
+   "note": "09:09 스레드 @wjddlfdid 07시 특가(가그린 제로 1.2L 두 통 42% 13,800원) 게시 — 사진 1장·본문 293자·문단 4개 유지 → https://www.threads.com/@wjddlfdid/post/Dgqro_cknJC · 09:10 스레드 @wjddlfdid 1번 카드뉴스(김연경2 9회·4,000석 2분 매진) 게시 — 카드 5장·본문 359자·문단 유지 → https://www.threads.com/@wjddlfdid/post/DgqrzcLEtiC · 두 글 비로그인 curl 200 확인 · 08:53 스레드 @wjddlfdid47 게시(카드 5장·본문 351자·문단 유지·링크 미리보기 삭제) · 12.08 보류 이력: 07시 특가 스레드(@wjddlfdid) 세션이 @wjddlfdid47로 잡혀 로그아웃 후 재로그인 → Meta reCAPTCHA 'Cannot contact reCAPTCHA' 2회 차단(위젯 로드 실패), 08:39 1번(@wjddlfdid) threads.com 직접 로그인(01065748410) 3회도 동일 → 보류 → 09:05 로그인이 풀린 세션을 넘겨받아 위 2건 게시 완료. 본문·이미지: work/inpock-1208/, work/insta-cardnews-1208-1/ · 참고: 스레드 작성창에서 본문을 먼저 입력하면 '미디어 첨부' 버튼이 사라져 사진을 붙일 수 없음 — 사진 먼저 첨부 후 본문 입력 순서로 게시해야 함 · 12:33~12:37 골드박스 생필품 특가 2건 게시 — @wjddlfdid47 코멧 키친타월 150매 8롤 2개(정가 23,000→48% 11,770원·상품평 247,696) → https://www.threads.com/@wjddlfdid47/post/DgrDoTLky0C · @wjddlfdid 초록매실 스파클링 제로 350ml 20개(정가 18,000→34% 11,750원·상품평 23,910) → https://www.threads.com/@wjddlfdid/post/DgrD5D6kkVw · 두 글 사진 1장·본문 365/326자·문단 4개·단축링크(lptag=AF2131179)+대가성 문구, 비로그인 curl 200 · 파트너스 목록가(60%/44%)와 상품 페이지 판매가가 달라 페이지 기준으로 기재 · @wjddlfdid 전환은 인스타 세션 전환 후 threads.com 로그아웃→원클릭 로그인, Meta 비밀번호 창은 저장된 threads.com 비밀번호로 통과(reCAPTCHA 없음) · 본문: work/threads-1208/"
   },
   {
    "id": "naver",
