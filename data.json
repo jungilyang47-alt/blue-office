@@ -1,211 +1,218 @@
 {
-  "date": "12.09",
-  "updated": "2026-12-09T11:41:31+09:00",
-  "live": true,
-  "bubble": {
-    "speaker": "블루",
-    "lines": [
-      "제주 노지 황금향 2.5kg 소과 <b>62% 13,600원</b>,",
-      "스레드 두 곳 <b>게시 완료</b> · 오늘 10건"
-    ]
-  },
-  "summary": [
-    {
-      "value": "4",
-      "unit": "채널",
-      "label": "가동",
-      "tone": "green"
-    },
-    {
-      "value": "10",
-      "unit": "건",
-      "label": "오늘 발행",
-      "tone": "ink"
-    },
-    {
-      "value": "0",
-      "unit": "건",
-      "label": "예약 대기",
-      "tone": "gold"
-    },
-    {
-      "value": "0",
-      "unit": "",
-      "label": "임시저장",
-      "tone": "gray"
-    }
-  ],
-  "channels": [
-    {
-      "id": "instagram",
-      "title": "인스타그램",
-      "emoji": "📷",
-      "badge": "발행 3",
-      "tone": "pink",
-      "items": [
-        {
-          "account": "인스타 1번 jiy4_7",
-          "brief": "08:35 연예 카드뉴스 · 장현성·양희정 은혼식·8년 각방·갱년기 고백 · 비비수산 원양산 꽁치 1kg 11,900원 · 카드 5장 · 프로필 링크 문구",
-          "time": "08:35",
-          "url": "https://www.instagram.com/p/DgtMcVKEyzz/"
-        },
-        {
-          "account": "인스타 1번 jiy4_7",
-          "brief": "07시 인포크링크 특가 쇼츠 · 릴스 48.2초 · 피죤 강력탈취 섬유유연제 3.1L×4개 36% 17,900원 · 프로필 링크 안내·대가성 문구",
-          "time": "07:22",
-          "url": "https://www.instagram.com/jiy4_7/reel/DgtDyNhpVsv/"
-        },
-        {
-          "account": "인스타 2번 wjddlfdid47",
-          "brief": "연예인 잇템 ⑩ 태연 '부활템' · 클리오 킬커버 파운웨어 파운데이션 디 오리지널 20,400원 · 카드 5장(원본 4:5·FB 공유 OFF·전체 공개) · 캡션 803자 문단 유지 · '프로필 링크에서 확인하세요' + 단축 링크 + 대가성 문구",
-          "time": "09:04",
-          "url": "https://www.instagram.com/p/DgtP0AFEuAb/"
-        }
-      ],
-      "note": "07:22 인포크링크 특가 쇼츠(1번 릴스) · 08:35 연예 제휴 카드뉴스 5장(자르기 원본·FB 공유 OFF·전체 공개·문단 간격 유지) · 08:15 카드뉴스 흐름 유지(유튜브 커뮤니티 게시물만 중단) · 09:04 2번 태연 클리오 파운데이션 카드뉴스 5장(문단 유지)"
-    },
-    {
-      "id": "threads",
-      "title": "스레드",
-      "emoji": "🧵",
-      "badge": "발행 5",
-      "tone": "blue",
-      "items": [
-        {
-          "account": "스레드 @wjddlfdid47",
-          "brief": "11:36 제주 노지 황금향 2.5kg 소과 · 62% 13,600원(정가 36,000·100g당 544원) · 사진 1장 · 본문 415자·문단 4개 · 단축 링크·대가성 문구",
-          "time": "11:36",
-          "url": "https://www.threads.com/@wjddlfdid47/post/DgthoWgE5Kw"
-        },
-        {
-          "account": "스레드 @wjddlfdid",
-          "brief": "11:40 제주 노지 황금향 2.5kg 소과 · 62% 13,600원(중과 24,800원 대비 100g당 450원 저렴) · 사진 1장 · 본문 423자·문단 4개 · 단축 링크·대가성 문구",
-          "time": "11:40",
-          "url": "https://www.threads.com/@wjddlfdid/post/Dgth2ueEqKV"
-        },
-        {
-          "account": "스레드 @wjddlfdid",
-          "brief": "08:39 연예 카드뉴스 · 장현성·양희정 은혼식 · 꽁치 1kg 11,900원 · 카드 5장 + 본문(문단 유지·단축 링크·대가성 문구)",
-          "time": "08:39",
-          "url": "https://www.threads.com/@wjddlfdid/post/DgtM8L-EvPi"
-        },
-        {
-          "account": "스레드 @wjddlfdid",
-          "brief": "피죤 강력탈취 섬유유연제 3.1L×4개 · 36% 17,900원 · 사진 1장 · 문단 4개 · 단축 링크",
-          "time": "07:20",
-          "url": "https://www.threads.com/@wjddlfdid/post/DgtD_HTElex"
-        },
-        {
-          "account": "스레드 @wjddlfdid47",
-          "brief": "태연 '부활템' 클리오 킬커버 파운데이션 · 카드 5장 · 본문 332자(500자 이내) · 문단 유지 · 단축 링크·대가성 문구 · 비로그인 200",
-          "time": "09:10",
-          "url": "https://www.threads.com/@wjddlfdid47/post/DgtQuvNkz4s"
-        }
-      ],
-      "note": "07:20 @wjddlfdid 특가 1건 · 08:39 카드뉴스 5장 게시(미디어 먼저 첨부 후 본문, 비로그인 200) · 09:10 @wjddlfdid47 2번 카드뉴스 5장 게시(본문 332자, 문단 유지) · 11:36·11:40 제주 노지 황금향 2.5kg 13,600원 두 계정 게시(사진 먼저 첨부·비로그인 200)"
-    },
-    {
-      "id": "naver",
-      "title": "블로그 · WP · 티스토리",
-      "emoji": "🟢",
-      "badge": "발행 2",
-      "tone": "green",
-      "items": [
-        {
-          "account": "티스토리 오토 인사이드",
-          "brief": "페달 오조작 방지장치 12월 17일 시행 튜닝 승인 면제 인증 기준 지원 조건 · 자동차 법규 · 5,364자·표 3개·사진 6장·태그 10개",
-          "title": "페달 오조작 방지장치 12월 17일 시행 튜닝 승인 면제 인증 기준 지원 조건",
-          "time": "05:30",
-          "url": "https://ilyang-auto.tistory.com/entry/%ED%8E%98%EB%8B%AC-%EC%98%A4%EC%A1%B0%EC%9E%91-%EB%B0%A9%EC%A7%80%EC%9E%A5%EC%B9%98-12%EC%9B%94-17%EC%9D%BC-%EC%8B%9C%ED%96%89-%ED%8A%9C%EB%8B%9D-%EC%8A%B9%EC%9D%B8-%EB%A9%B4%EC%A0%9C-%EC%9D%B8%EC%A6%9D-%EA%B8%B0%EC%A4%80-%EC%A7%80%EC%9B%90-%EC%A1%B0%EA%B1%B4"
-        },
-        {
-          "account": "티스토리 오늘 이슈",
-          "brief": "2027년 기초연금 월 38만원 인상 저소득 어르신 부부 감액 완화 대상과 신청 방법 · 라이프 · 5,144자·표 3개·사진 6장·태그 10개",
-          "title": "2027년 기초연금 월 38만원 인상 저소득 어르신 부부 감액 완화 대상과 신청 방법",
-          "time": "05:24",
-          "url": "https://ilyang4724.tistory.com/entry/2027%EB%85%84-%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B8%88-%EC%9B%94-38%EB%A7%8C%EC%9B%90-%EC%9D%B8%EC%83%81-%EC%A0%80%EC%86%8C%EB%93%9D-%EC%96%B4%EB%A5%B4%EC%8B%A0-%EB%B6%80%EB%B6%80-%EA%B0%90%EC%95%A1-%EC%99%84%ED%99%94-%EB%8C%80%EC%83%81%EA%B3%BC-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95"
-        }
-      ],
-      "note": "05:30 티스토리 <b>오토 인사이드</b> 자동차 법규 「페달 오조작 방지장치 12월 17일 시행 튜닝 승인 면제 인증 기준 지원 조건」 발행(7번째 글) → https://ilyang-auto.tistory.com/entry/%ED%8E%98%EB%8B%AC-%EC%98%A4%EC%A1%B0%EC%9E%91-%EB%B0%A9%EC%A7%80%EC%9E%A5%EC%B9%98-12%EC%9B%94-17%EC%9D%BC-%EC%8B%9C%ED%96%89-%ED%8A%9C%EB%8B%9D-%EC%8A%B9%EC%9D%B8-%EB%A9%B4%EC%A0%9C-%EC%9D%B8%EC%A6%9D-%EA%B8%B0%EC%A4%80-%EC%A7%80%EC%9B%90-%EC%A1%B0%EA%B1%B4 · HTTP 200·사진 6장 정상(검토중 0)·표 3개·태그 10개·대표이미지 첫 사진 · 애드센스 승인글. 05:24 티스토리 오늘 이슈 라이프 「2027년 기초연금 월 38만원 인상 저소득 어르신 부부 감액 완화 대상과 신청 방법」 발행(149번째 글) → https://ilyang4724.tistory.com/entry/2027%EB%85%84-%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B8%88-%EC%9B%94-38%EB%A7%8C%EC%9B%90-%EC%9D%B8%EC%83%81-%EC%A0%80%EC%86%8C%EB%93%9D-%EC%96%B4%EB%A5%B4%EC%8B%A0-%EB%B6%80%EB%B6%80-%EA%B0%90%EC%95%A1-%EC%99%84%ED%99%94-%EB%8C%80%EC%83%81%EA%B3%BC-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95 · 비로그인 HTTP 200·사진 6장 정상(검토중 0)·표 3개·태그 10개·대표이미지 첫 사진 · 애드센스 승인글"
-    },
-    {
-      "id": "video",
-      "title": "유튜브 · 클립",
-      "emoji": "🎬",
-      "badge": "발행 0 · 업로드 지연",
-      "tone": "gold",
-      "items": [],
-      "note": "07:15 쇼츠 업로드 시작 → 19%에서 반복 정지(원본 11.6MB·경량 5.5MB 2회 시도). 비공개 초안 + 공개 예약 상태로 대기 중, 공개 확인 못 함 · 커뮤니티 게시물은 중단 유지"
-    }
-  ],
-  "schedule": [
-    {
-      "time": "매일 07:00",
-      "title": "인포크링크 특가 쇼츠·스레드 발행",
-      "detail": "유튜브 쇼츠 업로드는 계속 · 유튜브 커뮤니티 게시물(08:15 카드뉴스)만 중단 — 12-08 일양님 지시",
-      "status": "가동중",
-      "state": "active"
-    },
-    {
-      "time": "08 · 13 · 18시",
-      "title": "티스토리 오늘 이슈 (엔터·경제복지·자동차)",
-      "status": "일시정지",
-      "state": "paused"
-    },
-    {
-      "time": "정기 발행",
-      "title": "네이버 블로그 (wjddlfdid47 · ilyang4724)",
-      "status": "일시정지",
-      "state": "paused"
-    },
-    {
-      "time": "07:35·12:30·18:30·21:30",
-      "title": "Blue Office 현황판 자동 갱신",
-      "status": "가동중",
-      "state": "active"
-    }
-  ],
-  "checks": [
-    {
-      "id": "yt-1209-upload",
-      "text": "12.09 쇼츠 유튜브 업로드 재시도(19% 정지)",
-      "done": false
-    },
-    {
-      "title": "티스토리 오토 인사이드 애드센스 심사",
-      "detail": "12-06 19:57 검토 요청 · '준비 중' · 승인글 6편 발행 완료(12-08 11:10 자동차보험 8주룰·향후치료비 추가)",
-      "state": "open"
-    },
-    {
-      "title": "자동차 블로그(ilyang4724) 임시저장 1건",
-      "detail": "발행 대기 중 · 확인 후 발행 여부 결정",
-      "state": "open"
-    },
-    {
-      "title": "티스토리 BYD Ti 7 검토중 사진 2장 교체 여부",
-      "detail": "이미지 교체 여부 확인 필요",
-      "state": "open"
-    },
-    {
-      "title": "워드프레스 데일리 양스 애드센스 연결",
-      "detail": "무료 요금제라 head 코드·ads.txt 삽입 불가 · 요금제 변경 또는 대안 필요",
-      "state": "open"
-    },
-    {
-      "title": "티스토리 오늘 이슈 애드센스 재검토",
-      "detail": "'가치가 별로 없는 콘텐츠' 사유 · 승인용 글 계속 보강 중(12-09 05:24 기초연금 38만원 글 추가, 총 149번째 글) · 승인글 더 쌓은 뒤 재검토 요청",
-      "state": "open"
-    },
-    {
-      "title": "티스토리 WORLD story(ilyang47) 다음 검색 누락 문의",
-      "detail": "cs.daum.net 접수 완료 · ilyang47@hanmail.net 답변 대기",
-      "state": "open"
-    },
-    {
-      "title": "중단 — 유튜브 커뮤니티 게시물 3건 재시도",
-      "detail": "12-08 09:16 커뮤니티 게시물 중단 지시로 종료(쇼츠 업로드는 계속) · 12-08 09:26 상태 변경 / 이력: 12.07 3건(송혜교 페이스 타월·두 번째 시그널·카리나 산타걸) + 12.08 2건(김연경2·이해리 바디크림) 모두 게시 후 피드 미노출 · 채널 24시간 한도 추정 → 한도 해제 후 재시도 필요(카드뉴스 파일 보관 중: downloads/insta-cardnews-1208-2/)",
-      "state": "stopped",
-      "status": "중단(12-08 커뮤니티 게시물 지시)"
-    }
+ "date": "12.09",
+ "updated": "2026-12-09T12:20:00+09:00",
+ "live": true,
+ "bubble": {
+  "speaker": "블루",
+  "lines": [
+   "블로그스팟 <b>실업급여 조기재취업수당</b> 승인글 발행 완료,",
+   "6,299자 · 표 3개 · 사진 6장 · 오늘 <b>11건</b>"
   ]
+ },
+ "summary": [
+  {
+   "value": "4",
+   "unit": "채널",
+   "label": "가동",
+   "tone": "green"
+  },
+  {
+   "value": "11",
+   "unit": "건",
+   "label": "오늘 발행",
+   "tone": "ink"
+  },
+  {
+   "value": "0",
+   "unit": "건",
+   "label": "예약 대기",
+   "tone": "gold"
+  },
+  {
+   "value": "0",
+   "unit": "",
+   "label": "임시저장",
+   "tone": "gray"
+  }
+ ],
+ "channels": [
+  {
+   "id": "instagram",
+   "title": "인스타그램",
+   "emoji": "📷",
+   "badge": "발행 3",
+   "tone": "pink",
+   "items": [
+    {
+     "account": "인스타 1번 jiy4_7",
+     "brief": "08:35 연예 카드뉴스 · 장현성·양희정 은혼식·8년 각방·갱년기 고백 · 비비수산 원양산 꽁치 1kg 11,900원 · 카드 5장 · 프로필 링크 문구",
+     "time": "08:35",
+     "url": "https://www.instagram.com/p/DgtMcVKEyzz/"
+    },
+    {
+     "account": "인스타 1번 jiy4_7",
+     "brief": "07시 인포크링크 특가 쇼츠 · 릴스 48.2초 · 피죤 강력탈취 섬유유연제 3.1L×4개 36% 17,900원 · 프로필 링크 안내·대가성 문구",
+     "time": "07:22",
+     "url": "https://www.instagram.com/jiy4_7/reel/DgtDyNhpVsv/"
+    },
+    {
+     "account": "인스타 2번 wjddlfdid47",
+     "brief": "연예인 잇템 ⑩ 태연 '부활템' · 클리오 킬커버 파운웨어 파운데이션 디 오리지널 20,400원 · 카드 5장(원본 4:5·FB 공유 OFF·전체 공개) · 캡션 803자 문단 유지 · '프로필 링크에서 확인하세요' + 단축 링크 + 대가성 문구",
+     "time": "09:04",
+     "url": "https://www.instagram.com/p/DgtP0AFEuAb/"
+    }
+   ],
+   "note": "07:22 인포크링크 특가 쇼츠(1번 릴스) · 08:35 연예 제휴 카드뉴스 5장(자르기 원본·FB 공유 OFF·전체 공개·문단 간격 유지) · 08:15 카드뉴스 흐름 유지(유튜브 커뮤니티 게시물만 중단) · 09:04 2번 태연 클리오 파운데이션 카드뉴스 5장(문단 유지)"
+  },
+  {
+   "id": "threads",
+   "title": "스레드",
+   "emoji": "🧵",
+   "badge": "발행 5",
+   "tone": "blue",
+   "items": [
+    {
+     "account": "스레드 @wjddlfdid47",
+     "brief": "11:36 제주 노지 황금향 2.5kg 소과 · 62% 13,600원(정가 36,000·100g당 544원) · 사진 1장 · 본문 415자·문단 4개 · 단축 링크·대가성 문구",
+     "time": "11:36",
+     "url": "https://www.threads.com/@wjddlfdid47/post/DgthoWgE5Kw"
+    },
+    {
+     "account": "스레드 @wjddlfdid",
+     "brief": "11:40 제주 노지 황금향 2.5kg 소과 · 62% 13,600원(중과 24,800원 대비 100g당 450원 저렴) · 사진 1장 · 본문 423자·문단 4개 · 단축 링크·대가성 문구",
+     "time": "11:40",
+     "url": "https://www.threads.com/@wjddlfdid/post/Dgth2ueEqKV"
+    },
+    {
+     "account": "스레드 @wjddlfdid",
+     "brief": "08:39 연예 카드뉴스 · 장현성·양희정 은혼식 · 꽁치 1kg 11,900원 · 카드 5장 + 본문(문단 유지·단축 링크·대가성 문구)",
+     "time": "08:39",
+     "url": "https://www.threads.com/@wjddlfdid/post/DgtM8L-EvPi"
+    },
+    {
+     "account": "스레드 @wjddlfdid",
+     "brief": "피죤 강력탈취 섬유유연제 3.1L×4개 · 36% 17,900원 · 사진 1장 · 문단 4개 · 단축 링크",
+     "time": "07:20",
+     "url": "https://www.threads.com/@wjddlfdid/post/DgtD_HTElex"
+    },
+    {
+     "account": "스레드 @wjddlfdid47",
+     "brief": "태연 '부활템' 클리오 킬커버 파운데이션 · 카드 5장 · 본문 332자(500자 이내) · 문단 유지 · 단축 링크·대가성 문구 · 비로그인 200",
+     "time": "09:10",
+     "url": "https://www.threads.com/@wjddlfdid47/post/DgtQuvNkz4s"
+    }
+   ],
+   "note": "07:20 @wjddlfdid 특가 1건 · 08:39 카드뉴스 5장 게시(미디어 먼저 첨부 후 본문, 비로그인 200) · 09:10 @wjddlfdid47 2번 카드뉴스 5장 게시(본문 332자, 문단 유지) · 11:36·11:40 제주 노지 황금향 2.5kg 13,600원 두 계정 게시(사진 먼저 첨부·비로그인 200)"
+  },
+  {
+   "id": "naver",
+   "title": "블로그 · WP · 티스토리",
+   "emoji": "🟢",
+   "badge": "발행 3",
+   "tone": "green",
+   "items": [
+    {
+     "account": "블로그스팟 액티브 시니어",
+     "brief": "실업급여 조기재취업수당 지급 요건(실업신고 14일·잔여 1/2·12개월 고용)·2026년 지급액 계산·청구 시기 3년 시효 · 복지 · 6,299자(공백 포함)·표 3개·사진 6장·라벨 8개",
+     "title": "실업급여 조기재취업수당 신청 조건 잔여 절반 남기고 12개월 재직 2026년 지급액 계산",
+     "time": "12:20",
+     "url": "https://ilyang47.blogspot.com/2026/12/12-2026.html"
+    },
+    {
+     "account": "티스토리 오토 인사이드",
+     "brief": "페달 오조작 방지장치 12월 17일 시행 튜닝 승인 면제 인증 기준 지원 조건 · 자동차 법규 · 5,364자·표 3개·사진 6장·태그 10개",
+     "title": "페달 오조작 방지장치 12월 17일 시행 튜닝 승인 면제 인증 기준 지원 조건",
+     "time": "05:30",
+     "url": "https://ilyang-auto.tistory.com/entry/%ED%8E%98%EB%8B%AC-%EC%98%A4%EC%A1%B0%EC%9E%91-%EB%B0%A9%EC%A7%80%EC%9E%A5%EC%B9%98-12%EC%9B%94-17%EC%9D%BC-%EC%8B%9C%ED%96%89-%ED%8A%9C%EB%8B%9D-%EC%8A%B9%EC%9D%B8-%EB%A9%B4%EC%A0%9C-%EC%9D%B8%EC%A6%9D-%EA%B8%B0%EC%A4%80-%EC%A7%80%EC%9B%90-%EC%A1%B0%EA%B1%B4"
+    },
+    {
+     "account": "티스토리 오늘 이슈",
+     "brief": "2027년 기초연금 월 38만원 인상 저소득 어르신 부부 감액 완화 대상과 신청 방법 · 라이프 · 5,144자·표 3개·사진 6장·태그 10개",
+     "title": "2027년 기초연금 월 38만원 인상 저소득 어르신 부부 감액 완화 대상과 신청 방법",
+     "time": "05:24",
+     "url": "https://ilyang4724.tistory.com/entry/2027%EB%85%84-%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B8%88-%EC%9B%94-38%EB%A7%8C%EC%9B%90-%EC%9D%B8%EC%83%81-%EC%A0%80%EC%86%8C%EB%93%9D-%EC%96%B4%EB%A5%B4%EC%8B%A0-%EB%B6%80%EB%B6%80-%EA%B0%90%EC%95%A1-%EC%99%84%ED%99%94-%EB%8C%80%EC%83%81%EA%B3%BC-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95"
+    }
+   ],
+   "note": "12:20 블로그스팟 <b>액티브 시니어</b> 애드센스 승인글 「실업급여 조기재취업수당 신청 조건 잔여 절반 남기고 12개월 재직 2026년 지급액 계산」 발행(59번째 글) → https://ilyang47.blogspot.com/2026/12/12-2026.html · HTTP 200·사진 6장 정상·표 3개·FAQ 5문항·라벨 8개·제휴 링크 0. 05:30 티스토리 <b>오토 인사이드</b> 자동차 법규 「페달 오조작 방지장치 12월 17일 시행 튜닝 승인 면제 인증 기준 지원 조건」 발행(7번째 글) → https://ilyang-auto.tistory.com/entry/%ED%8E%98%EB%8B%AC-%EC%98%A4%EC%A1%B0%EC%9E%91-%EB%B0%A9%EC%A7%80%EC%9E%A5%EC%B9%98-12%EC%9B%94-17%EC%9D%BC-%EC%8B%9C%ED%96%89-%ED%8A%9C%EB%8B%9D-%EC%8A%B9%EC%9D%B8-%EB%A9%B4%EC%A0%9C-%EC%9D%B8%EC%A6%9D-%EA%B8%B0%EC%A4%80-%EC%A7%80%EC%9B%90-%EC%A1%B0%EA%B1%B4 · HTTP 200·사진 6장 정상(검토중 0)·표 3개·태그 10개·대표이미지 첫 사진 · 애드센스 승인글. 05:24 티스토리 오늘 이슈 라이프 「2027년 기초연금 월 38만원 인상 저소득 어르신 부부 감액 완화 대상과 신청 방법」 발행(149번째 글) → https://ilyang4724.tistory.com/entry/2027%EB%85%84-%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B8%88-%EC%9B%94-38%EB%A7%8C%EC%9B%90-%EC%9D%B8%EC%83%81-%EC%A0%80%EC%86%8C%EB%93%9D-%EC%96%B4%EB%A5%B4%EC%8B%A0-%EB%B6%80%EB%B6%80-%EA%B0%90%EC%95%A1-%EC%99%84%ED%99%94-%EB%8C%80%EC%83%81%EA%B3%BC-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95 · 비로그인 HTTP 200·사진 6장 정상(검토중 0)·표 3개·태그 10개·대표이미지 첫 사진 · 애드센스 승인글"
+  },
+  {
+   "id": "video",
+   "title": "유튜브 · 클립",
+   "emoji": "🎬",
+   "badge": "발행 0 · 업로드 지연",
+   "tone": "gold",
+   "items": [],
+   "note": "07:15 쇼츠 업로드 시작 → 19%에서 반복 정지(원본 11.6MB·경량 5.5MB 2회 시도). 비공개 초안 + 공개 예약 상태로 대기 중, 공개 확인 못 함 · 커뮤니티 게시물은 중단 유지"
+  }
+ ],
+ "schedule": [
+  {
+   "time": "매일 07:00",
+   "title": "인포크링크 특가 쇼츠·스레드 발행",
+   "detail": "유튜브 쇼츠 업로드는 계속 · 유튜브 커뮤니티 게시물(08:15 카드뉴스)만 중단 — 12-08 일양님 지시",
+   "status": "가동중",
+   "state": "active"
+  },
+  {
+   "time": "08 · 13 · 18시",
+   "title": "티스토리 오늘 이슈 (엔터·경제복지·자동차)",
+   "status": "일시정지",
+   "state": "paused"
+  },
+  {
+   "time": "정기 발행",
+   "title": "네이버 블로그 (wjddlfdid47 · ilyang4724)",
+   "status": "일시정지",
+   "state": "paused"
+  },
+  {
+   "time": "07:35·12:30·18:30·21:30",
+   "title": "Blue Office 현황판 자동 갱신",
+   "status": "가동중",
+   "state": "active"
+  }
+ ],
+ "checks": [
+  {
+   "id": "yt-1209-upload",
+   "text": "12.09 쇼츠 유튜브 업로드 재시도(19% 정지)",
+   "done": false
+  },
+  {
+   "title": "티스토리 오토 인사이드 애드센스 심사",
+   "detail": "12-06 19:57 검토 요청 · '준비 중' · 승인글 6편 발행 완료(12-08 11:10 자동차보험 8주룰·향후치료비 추가)",
+   "state": "open"
+  },
+  {
+   "title": "자동차 블로그(ilyang4724) 임시저장 1건",
+   "detail": "발행 대기 중 · 확인 후 발행 여부 결정",
+   "state": "open"
+  },
+  {
+   "title": "티스토리 BYD Ti 7 검토중 사진 2장 교체 여부",
+   "detail": "이미지 교체 여부 확인 필요",
+   "state": "open"
+  },
+  {
+   "title": "워드프레스 데일리 양스 애드센스 연결",
+   "detail": "무료 요금제라 head 코드·ads.txt 삽입 불가 · 요금제 변경 또는 대안 필요",
+   "state": "open"
+  },
+  {
+   "title": "티스토리 오늘 이슈 애드센스 재검토",
+   "detail": "'가치가 별로 없는 콘텐츠' 사유 · 승인용 글 계속 보강 중(12-09 05:24 기초연금 38만원 글 추가, 총 149번째 글) · 승인글 더 쌓은 뒤 재검토 요청",
+   "state": "open"
+  },
+  {
+   "title": "티스토리 WORLD story(ilyang47) 다음 검색 누락 문의",
+   "detail": "cs.daum.net 접수 완료 · ilyang47@hanmail.net 답변 대기",
+   "state": "open"
+  },
+  {
+   "title": "중단 — 유튜브 커뮤니티 게시물 3건 재시도",
+   "detail": "12-08 09:16 커뮤니티 게시물 중단 지시로 종료(쇼츠 업로드는 계속) · 12-08 09:26 상태 변경 / 이력: 12.07 3건(송혜교 페이스 타월·두 번째 시그널·카리나 산타걸) + 12.08 2건(김연경2·이해리 바디크림) 모두 게시 후 피드 미노출 · 채널 24시간 한도 추정 → 한도 해제 후 재시도 필요(카드뉴스 파일 보관 중: downloads/insta-cardnews-1208-2/)",
+   "state": "stopped",
+   "status": "중단(12-08 커뮤니티 게시물 지시)"
+  }
+ ]
 }
