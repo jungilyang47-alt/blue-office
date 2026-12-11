@@ -1,179 +1,191 @@
 {
- "date": "12.11",
- "updated": "2026-12-11T08:45:07+09:00",
- "live": true,
- "bubble": {
-  "speaker": "블루",
-  "lines": [
-   "넷플릭스 <b>천천히 강렬하게</b> 파트1 공개 카드뉴스(송혜교·공유),",
-   "인스타 1번·스레드 <b>게시 완료</b> · 제휴 브리츠 LP감성 스피커"
+  "date": "12.11",
+  "updated": "2026-12-11T09:05:26+09:00",
+  "live": true,
+  "bubble": {
+    "speaker": "블루",
+    "lines": [
+      "박지훈 <b>공항패션</b> 잇템 카드뉴스(슈퍼드라이) · 인스타 2번·스레드 게시 완료,",
+      "제휴 유니 퍼퍼 덕다운 <b>29% 94,000원</b> · 인포크링크 반영"
+    ]
+  },
+  "summary": [
+    {
+      "value": "4",
+      "unit": "채널",
+      "label": "가동",
+      "tone": "green"
+    },
+    {
+      "value": "7",
+      "unit": "건",
+      "label": "오늘 발행",
+      "tone": "ink"
+    },
+    {
+      "value": "0",
+      "unit": "건",
+      "label": "업로드 대기",
+      "tone": "gold"
+    },
+    {
+      "value": "0",
+      "unit": "건",
+      "label": "임시저장",
+      "tone": "gray"
+    }
+  ],
+  "channels": [
+    {
+      "id": "instagram",
+      "title": "인스타그램",
+      "emoji": "📷",
+      "badge": "발행 3",
+      "tone": "pink",
+      "items": [
+        {
+          "account": "인스타 1번 jiy4_7",
+          "brief": "07:26 07시 인포크링크 특가 쇼츠 · 릴스 43.2초 · 닥터지 블랙 스네일 크림 듀오 50ml×2 정가 54,000원→57% 22,800원 · 프로필 링크 안내·대가성 문구·해시태그 10개 · AI 레이블 OFF·FB 공유 OFF · 비로그인 200",
+          "time": "07:26",
+          "url": "https://www.instagram.com/jiy4_7/reel/DgyN7ewBH53/"
+        },
+        {
+          "account": "인스타 1번 jiy4_7",
+          "brief": "08:40 넷플릭스 '천천히 강렬하게' 파트1 공개 카드뉴스 5장(송혜교·공유) · 브리츠 LP감성 스피커 라디오 BA-MK202 정가 64,000원→26% 47,340원 · 원본 4:5·FB 공유 OFF·캡션 982자 문단 8개 유지·해시태그 10개 · 비로그인 200",
+          "time": "08:40",
+          "url": "https://www.instagram.com/p/DgyWw9MExZQ/"
+        },
+        {
+          "account": "인스타 2번 wjddlfdid47",
+          "brief": "09:00 연예인 잇템 카드뉴스 5장 · 박지훈 공항패션 에어쉘 다운(정가 259,000원, 쿠팡 미판매) · 제휴 슈퍼드라이 유니 퍼퍼 덕다운 SDUJDFO07 134,200원→29% 94,000원 · 원본 4:5·FB 공유 OFF·캡션 873자 문단 7개 유지·해시태그 10개·프로필 링크 문구",
+          "time": "09:00",
+          "url": "https://www.instagram.com/p/DgyY-_CErvb/"
+        }
+      ],
+      "note": "07:26 07시 특가 쇼츠(닥터지) · 08:40 카드뉴스 1번('천천히 강렬하게'+브리츠 스피커) · 09:00 카드뉴스 2번(박지훈 에어쉘 다운+유니 퍼퍼)"
+    },
+    {
+      "id": "threads",
+      "title": "스레드",
+      "emoji": "🧵",
+      "badge": "발행 3",
+      "tone": "blue",
+      "items": [
+        {
+          "account": "스레드 @wjddlfdid",
+          "brief": "07:29 인포크링크 특가 · 닥터지 블랙 스네일 크림 듀오 정가 54,000원→57% 22,800원 · 사진 1장 먼저 첨부 후 본문 366자·문단 6개·단축 링크·대가성 문구·비로그인 200",
+          "time": "07:29",
+          "url": "https://www.threads.com/@wjddlfdid/post/DgyORiyEqnB"
+        },
+        {
+          "account": "스레드 @wjddlfdid",
+          "brief": "08:47 카드뉴스 5장 먼저 첨부 후 본문 339자·문단 5개 · 브리츠 LP감성 스피커 26% 47,340원 · 단축 링크·대가성 문구 포함 · 비로그인 200",
+          "time": "08:47",
+          "url": "https://www.threads.com/@wjddlfdid/post/DgyXCLAEtY3"
+        },
+        {
+          "account": "스레드 @wjddlfdid47",
+          "brief": "09:02 카드뉴스 5장 먼저 첨부 후 본문 332자·문단 4개 · 슈퍼드라이 유니 퍼퍼 덕다운 29% 94,000원 · 단축 링크·대가성 문구 포함",
+          "time": "09:02",
+          "url": "https://www.threads.com/@wjddlfdid47/post/DgyZOWlk6Nq"
+        }
+      ],
+      "note": "07:29 특가(닥터지) · 08:47 카드뉴스 1번 · 09:02 카드뉴스 2번"
+    },
+    {
+      "id": "naver",
+      "title": "블로그 · WP · 티스토리",
+      "emoji": "🟢",
+      "badge": "발행 0",
+      "tone": "green",
+      "items": [],
+      "note": "12.11 07시 현재 블로그 발행 없음(요청 시 발행) · 티스토리·네이버 정기 발행 일시정지 유지"
+    },
+    {
+      "id": "video",
+      "title": "유튜브 · 클립",
+      "emoji": "🎬",
+      "badge": "발행 1",
+      "tone": "gold",
+      "items": [
+        {
+          "account": "유튜브 쇼츠 오늘이슈",
+          "brief": "07:34 쇼츠 공개 · 닥터지 블랙 스네일 크림 듀오 57% 22,800원 · 0:43 · 제목·설명·아동용 아님 · 공개 후 고정 댓글(@iyJung) · 비로그인 재생 확인(isPrivate false)",
+          "time": "07:34",
+          "url": "https://youtube.com/shorts/UsUSF7ZV1IE"
+        }
+      ],
+      "note": "07:20 업로드 시작(경량본 5.6MB) → 19%에서 잠시 멈춘 뒤 07:34 완료·공개, SD 처리·검사 완료(문제 없음) · 고정 댓글에 프로필 링크 안내 + 쿠팡 파트너스 대가성 문구 · 경량본 work/inpock-1211/shorts-drg-1211-light.mp4"
+    }
+  ],
+  "schedule": [
+    {
+      "time": "매일 07:00",
+      "title": "인포크링크 특가 쇼츠·스레드 발행",
+      "detail": "유튜브 쇼츠 업로드는 계속 · 유튜브 커뮤니티 게시물(08:15 카드뉴스)만 중단 — 12-08 일양님 지시",
+      "status": "가동중",
+      "state": "active"
+    },
+    {
+      "time": "08 · 13 · 18시",
+      "title": "티스토리 오늘 이슈 (엔터·경제복지·자동차)",
+      "status": "일시정지",
+      "state": "paused"
+    },
+    {
+      "time": "정기 발행",
+      "title": "네이버 블로그 (wjddlfdid47 · ilyang4724)",
+      "status": "일시정지",
+      "state": "paused"
+    },
+    {
+      "time": "07:35·12:30·18:30·21:30",
+      "title": "Blue Office 현황판 자동 갱신",
+      "status": "가동중",
+      "state": "active"
+    }
+  ],
+  "checks": [
+    {
+      "id": "yt-1210-upload",
+      "text": "12.10 특가 쇼츠 유튜브(2oz-br5HbzM) 여전히 비공개 — 공개 확인 안 됨 · 재업로드 필요",
+      "done": false
+    },
+    {
+      "title": "티스토리 오토 인사이드 애드센스 심사",
+      "detail": "12-06 19:57 검토 요청 · '준비 중' · 승인글 10편 발행 완료(12-11 00:11 조건부 운전면허 추가)",
+      "state": "open"
+    },
+    {
+      "title": "자동차 블로그(ilyang4724) 임시저장 1건",
+      "detail": "발행 대기 중 · 확인 후 발행 여부 결정",
+      "state": "open"
+    },
+    {
+      "title": "티스토리 BYD Ti 7 검토중 사진 2장 교체 여부",
+      "detail": "이미지 교체 여부 확인 필요",
+      "state": "open"
+    },
+    {
+      "title": "워드프레스 데일리 양스 애드센스 연결",
+      "detail": "무료 요금제라 head 코드·ads.txt 삽입 불가 · 요금제 변경 또는 대안 필요",
+      "state": "open"
+    },
+    {
+      "title": "티스토리 오늘 이슈 애드센스 재검토",
+      "detail": "'가치가 별로 없는 콘텐츠' 사유 · 승인용 글 계속 보강 중(12-09 05:24 기초연금 38만원 글 추가, 총 149번째 글) · 승인글 더 쌓은 뒤 재검토 요청",
+      "state": "open"
+    },
+    {
+      "title": "티스토리 WORLD story(ilyang47) 다음 검색 누락 문의",
+      "detail": "cs.daum.net 접수 완료 · ilyang47@hanmail.net 답변 대기",
+      "state": "open"
+    },
+    {
+      "title": "중단 — 유튜브 커뮤니티 게시물 3건 재시도",
+      "detail": "12-08 09:16 커뮤니티 게시물 중단 지시로 종료(쇼츠 업로드는 계속) · 12-08 09:26 상태 변경 / 이력: 12.07 3건(송혜교 페이스 타월·두 번째 시그널·카리나 산타걸) + 12.08 2건(김연경2·이해리 바디크림) 모두 게시 후 피드 미노출 · 채널 24시간 한도 추정 → 한도 해제 후 재시도 필요(카드뉴스 파일 보관 중: downloads/insta-cardnews-1208-2/)",
+      "state": "stopped",
+      "status": "중단(12-08 커뮤니티 게시물 지시)"
+    }
   ]
- },
- "summary": [
-  {
-   "value": "4",
-   "unit": "채널",
-   "label": "가동",
-   "tone": "green"
-  },
-  {
-   "value": "5",
-   "unit": "건",
-   "label": "오늘 발행",
-   "tone": "ink"
-  },
-  {
-   "value": "0",
-   "unit": "건",
-   "label": "업로드 대기",
-   "tone": "gold"
-  },
-  {
-   "value": "0",
-   "unit": "건",
-   "label": "임시저장",
-   "tone": "gray"
-  }
- ],
- "channels": [
-  {
-   "id": "instagram",
-   "title": "인스타그램",
-   "emoji": "📷",
-   "badge": "발행 2",
-   "tone": "pink",
-   "items": [
-    {
-     "account": "인스타 1번 jiy4_7",
-     "brief": "07:26 07시 인포크링크 특가 쇼츠 · 릴스 43.2초 · 닥터지 블랙 스네일 크림 듀오 50ml×2 정가 54,000원→57% 22,800원 · 프로필 링크 안내·대가성 문구·해시태그 10개 · AI 레이블 OFF·FB 공유 OFF · 비로그인 200",
-     "time": "07:26",
-     "url": "https://www.instagram.com/jiy4_7/reel/DgyN7ewBH53/"
-    },
-    {
-     "account": "인스타 1번 jiy4_7",
-     "brief": "08:40 넷플릭스 '천천히 강렬하게' 파트1 공개 카드뉴스 5장(송혜교·공유) · 브리츠 LP감성 스피커 라디오 BA-MK202 정가 64,000원→26% 47,340원 · 원본 4:5·FB 공유 OFF·캡션 982자 문단 8개 유지·해시태그 10개 · 비로그인 200",
-     "time": "08:40",
-     "url": "https://www.instagram.com/p/DgyWw9MExZQ/"
-    }
-   ],
-   "note": "07:26 07시 특가 쇼츠(닥터지) · 08:40 카드뉴스 1번('천천히 강렬하게'+브리츠 스피커)"
-  },
-  {
-   "id": "threads",
-   "title": "스레드",
-   "emoji": "🧵",
-   "badge": "발행 2",
-   "tone": "blue",
-   "items": [
-    {
-     "account": "스레드 @wjddlfdid",
-     "brief": "07:29 인포크링크 특가 · 닥터지 블랙 스네일 크림 듀오 정가 54,000원→57% 22,800원 · 사진 1장 먼저 첨부 후 본문 366자·문단 6개·단축 링크·대가성 문구·비로그인 200",
-     "time": "07:29",
-     "url": "https://www.threads.com/@wjddlfdid/post/DgyORiyEqnB"
-    },
-    {
-     "account": "스레드 @wjddlfdid",
-     "brief": "08:47 카드뉴스 5장 먼저 첨부 후 본문 339자·문단 5개 · 브리츠 LP감성 스피커 26% 47,340원 · 단축 링크·대가성 문구 포함 · 비로그인 200",
-     "time": "08:47",
-     "url": "https://www.threads.com/@wjddlfdid/post/DgyXCLAEtY3"
-    }
-   ],
-   "note": "07:29 특가(닥터지) · 08:47 카드뉴스('천천히 강렬하게'+브리츠 스피커)"
-  },
-  {
-   "id": "naver",
-   "title": "블로그 · WP · 티스토리",
-   "emoji": "🟢",
-   "badge": "발행 0",
-   "tone": "green",
-   "items": [],
-   "note": "12.11 07시 현재 블로그 발행 없음(요청 시 발행) · 티스토리·네이버 정기 발행 일시정지 유지"
-  },
-  {
-   "id": "video",
-   "title": "유튜브 · 클립",
-   "emoji": "🎬",
-   "badge": "발행 1",
-   "tone": "gold",
-   "items": [
-    {
-     "account": "유튜브 쇼츠 오늘이슈",
-     "brief": "07:34 쇼츠 공개 · 닥터지 블랙 스네일 크림 듀오 57% 22,800원 · 0:43 · 제목·설명·아동용 아님 · 공개 후 고정 댓글(@iyJung) · 비로그인 재생 확인(isPrivate false)",
-     "time": "07:34",
-     "url": "https://youtube.com/shorts/UsUSF7ZV1IE"
-    }
-   ],
-   "note": "07:20 업로드 시작(경량본 5.6MB) → 19%에서 잠시 멈춘 뒤 07:34 완료·공개, SD 처리·검사 완료(문제 없음) · 고정 댓글에 프로필 링크 안내 + 쿠팡 파트너스 대가성 문구 · 경량본 work/inpock-1211/shorts-drg-1211-light.mp4"
-  }
- ],
- "schedule": [
-  {
-   "time": "매일 07:00",
-   "title": "인포크링크 특가 쇼츠·스레드 발행",
-   "detail": "유튜브 쇼츠 업로드는 계속 · 유튜브 커뮤니티 게시물(08:15 카드뉴스)만 중단 — 12-08 일양님 지시",
-   "status": "가동중",
-   "state": "active"
-  },
-  {
-   "time": "08 · 13 · 18시",
-   "title": "티스토리 오늘 이슈 (엔터·경제복지·자동차)",
-   "status": "일시정지",
-   "state": "paused"
-  },
-  {
-   "time": "정기 발행",
-   "title": "네이버 블로그 (wjddlfdid47 · ilyang4724)",
-   "status": "일시정지",
-   "state": "paused"
-  },
-  {
-   "time": "07:35·12:30·18:30·21:30",
-   "title": "Blue Office 현황판 자동 갱신",
-   "status": "가동중",
-   "state": "active"
-  }
- ],
- "checks": [
-  {
-   "id": "yt-1210-upload",
-   "text": "12.10 특가 쇼츠 유튜브(2oz-br5HbzM) 여전히 비공개 — 공개 확인 안 됨 · 재업로드 필요",
-   "done": false
-  },
-  {
-   "title": "티스토리 오토 인사이드 애드센스 심사",
-   "detail": "12-06 19:57 검토 요청 · '준비 중' · 승인글 10편 발행 완료(12-11 00:11 조건부 운전면허 추가)",
-   "state": "open"
-  },
-  {
-   "title": "자동차 블로그(ilyang4724) 임시저장 1건",
-   "detail": "발행 대기 중 · 확인 후 발행 여부 결정",
-   "state": "open"
-  },
-  {
-   "title": "티스토리 BYD Ti 7 검토중 사진 2장 교체 여부",
-   "detail": "이미지 교체 여부 확인 필요",
-   "state": "open"
-  },
-  {
-   "title": "워드프레스 데일리 양스 애드센스 연결",
-   "detail": "무료 요금제라 head 코드·ads.txt 삽입 불가 · 요금제 변경 또는 대안 필요",
-   "state": "open"
-  },
-  {
-   "title": "티스토리 오늘 이슈 애드센스 재검토",
-   "detail": "'가치가 별로 없는 콘텐츠' 사유 · 승인용 글 계속 보강 중(12-09 05:24 기초연금 38만원 글 추가, 총 149번째 글) · 승인글 더 쌓은 뒤 재검토 요청",
-   "state": "open"
-  },
-  {
-   "title": "티스토리 WORLD story(ilyang47) 다음 검색 누락 문의",
-   "detail": "cs.daum.net 접수 완료 · ilyang47@hanmail.net 답변 대기",
-   "state": "open"
-  },
-  {
-   "title": "중단 — 유튜브 커뮤니티 게시물 3건 재시도",
-   "detail": "12-08 09:16 커뮤니티 게시물 중단 지시로 종료(쇼츠 업로드는 계속) · 12-08 09:26 상태 변경 / 이력: 12.07 3건(송혜교 페이스 타월·두 번째 시그널·카리나 산타걸) + 12.08 2건(김연경2·이해리 바디크림) 모두 게시 후 피드 미노출 · 채널 24시간 한도 추정 → 한도 해제 후 재시도 필요(카드뉴스 파일 보관 중: downloads/insta-cardnews-1208-2/)",
-   "state": "stopped",
-   "status": "중단(12-08 커뮤니티 게시물 지시)"
-  }
- ]
 }
