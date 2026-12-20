@@ -17,7 +17,7 @@ IG1 = "https://www.instagram.com/jiy4_7/reel/DhJ-4f-seF4/"
 IG2 = "https://www.instagram.com/wjddlfdid47/reel/DhJ_H23x9ss/"
 TH1 = "https://www.threads.com/@wjddlfdid/post/DhJ_ig7EkhN"
 TH2 = "https://www.threads.com/@wjddlfdid47/post/DhJ_SKUk6d0"
-YT = "https://youtube.com/shorts/btVdE2Xvldc"
+YT = "https://youtube.com/shorts/PRE-vWzJ-KM"
 
 mode = sys.argv[1] if len(sys.argv) > 1 else "draft"
 published = (mode == "published")
@@ -98,7 +98,7 @@ if not any(it.get("url") == YT for it in vd["items"]):
     if published:
         brief += "공개 게시 · 채널 Shorts 목록·RSS·oEmbed 200 확인"
     else:
-        brief += ("⚠️ 업로드가 22%에서 멈춰 공개 안 됨 · 초안 링크 btVdE2Xvldc · 업로드·처리 완료 시 공개로 전환되도록 '공개' 설정 상태 · "
+        brief += ("⚠️ 업로드가 22%에서 멈춰 공개 안 됨 · 초안 링크 PRE-vWzJ-KM · 업로드·처리 완료 시 공개로 전환되도록 '공개' 설정 상태 · "
                   "채널 RSS 미노출(공개 전) · oEmbed 200 · 폰 전달용 work/inpock-1220e/shorts-kleenex-1220-mobile.mp4 (1.80MB, 720×1280) · "
                   "제목·설명은 work/inpock-1220e/yt_title.txt·yt_desc.txt")
     vd["items"].append({
@@ -112,7 +112,7 @@ if "12시 30분 인포크링크 특가 쇼츠" not in vd.get("note", ""):
     vd["note"] = (vd.get("note", "").rstrip(" ·") +
                   " · 12:44 12시 30분 인포크링크 특가 쇼츠(크리넥스 울트라클린 4겹 30롤 화장지) — 유튜브 스튜디오 업로드 시작·제목/설명/AI 고지 '아니요' 입력·공개 설정 후 게시 클릭, " +
                   ("공개 확인(채널 Shorts 목록·RSS·oEmbed 200)" if published else
-                   "업로드가 22%에서 멈춰 초안 대기(초안 링크 btVdE2Xvldc · RSS 미노출) · 경량본 work/inpock-1220e/shorts-kleenex-1220-mobile.mp4 (1.80MB)"))
+                   "업로드가 22%에서 멈춰 초안 대기(초안 링크 PRE-vWzJ-KM · RSS 미노출) · 경량본 work/inpock-1220e/shorts-kleenex-1220-mobile.mp4 (1.80MB)"))
 
 # ---- bubble ----
 lines = d["bubble"]["lines"]
@@ -123,7 +123,7 @@ if not any("12시 30분 인포크링크" in ln for ln in lines):
     )
     lines.append(
         "<b>츠바키 프리미엄 볼륨 앤 리페어 샴푸 450ml×2</b> 23,000→<b>39% 13,820원</b>(한 통 6,910원꼴 · @wjddlfdid47 릴스·스레드) · " +
-        ("5곳 모두 공개" if published else "4곳 공개, 유튜브는 업로드 22% 멈춤으로 초안(btVdE2Xvldc)") +
+        ("5곳 모두 공개" if published else "4곳 공개, 유튜브는 업로드 22% 멈춤으로 초안(PRE-vWzJ-KM)") +
         " · 오늘 <b>" + total_txt + "건</b> 발행"
     )
     if not published:
@@ -131,7 +131,7 @@ if not any("12시 30분 인포크링크" in ln for ln in lines):
         for i, ln in enumerate(lines):
             if ln.startswith("참고 — 업로드 대기"):
                 lines[i] = (
-                    "참고 — 업로드 대기 <b>4건</b>(듄: 파트 3 초안 ghdm8G0X-b4 · 굿파트너2 초안 Ba1B_H-kMc4 · <b>호프</b> 초안 yC-ty9rdyPQ · <b>크리넥스</b> 초안 btVdE2Xvldc)은 아직 공개 전 · "
+                    "참고 — 업로드 대기 <b>4건</b>(듄: 파트 3 초안 ghdm8G0X-b4 · 굿파트너2 초안 Ba1B_H-kMc4 · <b>호프</b> 초안 yC-ty9rdyPQ · <b>크리넥스</b> 초안 PRE-vWzJ-KM)은 아직 공개 전 · "
                     "크리넥스 쇼츠는 유튜브 업로드가 22%에서 멈춰 초안으로 남음(제목·설명·공개 설정 입력 후 게시 클릭 · 업로드·처리 완료 시 공개 전환 예정) · "
                     "폰 전달용 경량본 work/inpock-1220e/shorts-kleenex-1220-mobile.mp4 (1.80MB)"
                 )
